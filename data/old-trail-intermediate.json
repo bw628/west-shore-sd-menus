@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T07:36:42.840486Z",
+  "generated_at": "2026-12-03T12:20:19.437744Z",
   "school": "Old Trail Intermediate School",
   "slug": "old-trail-intermediate",
   "weeks": [
@@ -8259,8 +8259,8 @@
           "Cinnamon Toast Crunch",
           "Trix Cereal",
           "Lucky Charms Cereal",
-          "Cocoa Puffs Cereal Bar",
-          "Giant Vanilla Goldfish Grahams"
+          "Giant Vanilla Goldfish Grahams",
+          "Cocoa Puffs Cereal Bar"
         ],
         "fruit": [
           "Craisins",
@@ -8281,8 +8281,8 @@
         ],
         "milk": [
           "Chocolate Skim Milk",
-          "1% Chocolate Milk",
           "1% Milk",
+          "1% Chocolate Milk",
           "1% Lactose Free Milk"
         ]
       },
@@ -8484,25 +8484,6 @@
               "mg_vitamin_c": 6.0,
               "serving_size": "1 bowl"
             },
-            "Cocoa Puffs Cereal Bar": {
-              "calories": 150.0,
-              "g_fat": 4.0,
-              "g_saturated_fat": 0.0,
-              "g_trans_fat": 0.0,
-              "mg_cholesterol": 0.0,
-              "mg_sodium": 100.0,
-              "g_carbs": 29.0,
-              "g_fiber": 3.0,
-              "g_sugar": 9.0,
-              "g_added_sugar": 8.0,
-              "g_protein": 3.0,
-              "mcg_vitamin_d": 0.0,
-              "mg_calcium": 260.0,
-              "mg_iron": 2.0,
-              "mg_potassium": 100.0,
-              "mg_vitamin_c": 5.0,
-              "serving_size": "1 each"
-            },
             "Giant Vanilla Goldfish Grahams": {
               "calories": 120.0,
               "g_fat": 4.0,
@@ -8521,6 +8502,25 @@
               "mg_potassium": 40.0,
               "mg_vitamin_c": 3.0,
               "serving_size": "1 package"
+            },
+            "Cocoa Puffs Cereal Bar": {
+              "calories": 150.0,
+              "g_fat": 4.0,
+              "g_saturated_fat": 0.0,
+              "g_trans_fat": 0.0,
+              "mg_cholesterol": 0.0,
+              "mg_sodium": 100.0,
+              "g_carbs": 29.0,
+              "g_fiber": 3.0,
+              "g_sugar": 9.0,
+              "g_added_sugar": 8.0,
+              "g_protein": 3.0,
+              "mcg_vitamin_d": 0.0,
+              "mg_calcium": 260.0,
+              "mg_iron": 2.0,
+              "mg_potassium": 100.0,
+              "mg_vitamin_c": 5.0,
+              "serving_size": "1 each"
             }
           },
           "fruit": {
@@ -8787,6 +8787,23 @@
               "mg_potassium": 380.0,
               "serving_size": "1 carton"
             },
+            "1% Milk": {
+              "calories": 100.0,
+              "g_fat": 2.5,
+              "g_saturated_fat": 1.5,
+              "mg_cholesterol": 12.0,
+              "mg_sodium": 105.0,
+              "g_carbs": 12.0,
+              "g_fiber": 0.0,
+              "g_sugar": 13.0,
+              "g_protein": 8.0,
+              "mcg_vitamin_d": 2.9,
+              "mg_calcium": 310.0,
+              "mg_iron": 0.1,
+              "mg_potassium": 370.0,
+              "mg_vitamin_c": 0.0,
+              "serving_size": "1 carton"
+            },
             "1% Chocolate Milk": {
               "calories": 150.0,
               "g_fat": 2.5,
@@ -8803,23 +8820,6 @@
               "mg_calcium": 330.0,
               "mg_iron": 0.4,
               "mg_potassium": 380.0,
-              "serving_size": "1 carton"
-            },
-            "1% Milk": {
-              "calories": 100.0,
-              "g_fat": 2.5,
-              "g_saturated_fat": 1.5,
-              "mg_cholesterol": 12.0,
-              "mg_sodium": 105.0,
-              "g_carbs": 12.0,
-              "g_fiber": 0.0,
-              "g_sugar": 13.0,
-              "g_protein": 8.0,
-              "mcg_vitamin_d": 2.9,
-              "mg_calcium": 310.0,
-              "mg_iron": 0.1,
-              "mg_potassium": 370.0,
-              "mg_vitamin_c": 0.0,
               "serving_size": "1 carton"
             },
             "1% Lactose Free Milk": {

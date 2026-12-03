@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T07:36:44.884351Z",
+  "generated_at": "2026-12-03T12:20:21.974939Z",
   "school": "Rossmoyne Primary School",
   "slug": "rossmoyne-elementary",
   "weeks": [
@@ -714,7 +714,6 @@
           "Fresh Apple Wedges",
           "Fresh Orange",
           "Fresh Apple Slices",
-          "Fresh Grapes",
           "Fresh Strawberry Halves"
         ],
         "condiments": [],
@@ -1191,24 +1190,6 @@
               "mg_vitamin_c": 58.0,
               "serving_size": "1 each"
             },
-            "Fresh Grapes": {
-              "calories": 60.0,
-              "g_fat": 0.0,
-              "g_saturated_fat": 0.0,
-              "g_trans_fat": 0.0,
-              "mg_cholesterol": 0.0,
-              "mg_sodium": 0.0,
-              "g_carbs": 15.0,
-              "g_fiber": 1.0,
-              "g_sugar": 14.0,
-              "g_protein": 1.0,
-              "mcg_vitamin_d": 0.0,
-              "mg_calcium": 10.0,
-              "mg_iron": 0.2,
-              "mg_potassium": 160.0,
-              "mg_vitamin_c": 3.0,
-              "serving_size": "0.5 cups"
-            },
             "Fresh Strawberry Halves": {
               "calories": 25.0,
               "g_fat": 0.0,
@@ -1332,7 +1313,6 @@
         ],
         "fruit": [
           "Fresh Apple Wedges",
-          "Fresh Pear Half",
           "Fresh Orange",
           "Fresh Apple Slices"
         ],
@@ -1790,24 +1770,6 @@
               "mg_potassium": 65.0,
               "mg_vitamin_c": 3.0,
               "serving_size": "4 wedge"
-            },
-            "Fresh Pear Half": {
-              "calories": 50.0,
-              "g_fat": 0.0,
-              "g_saturated_fat": 0.0,
-              "g_trans_fat": 0.0,
-              "mg_cholesterol": 0.0,
-              "mg_sodium": 0.0,
-              "g_carbs": 14.0,
-              "g_fiber": 3.0,
-              "g_sugar": 9.0,
-              "g_protein": 0.0,
-              "mcg_vitamin_d": 0.0,
-              "mg_calcium": 10.0,
-              "mg_iron": 0.2,
-              "mg_potassium": 110.0,
-              "mg_vitamin_c": 4.0,
-              "serving_size": "0.5 each"
             },
             "Fresh Orange": {
               "calories": 45.0,

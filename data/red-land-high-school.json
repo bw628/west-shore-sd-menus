@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T07:36:43.686694Z",
+  "generated_at": "2026-12-03T12:20:20.521553Z",
   "school": "Red Land High School",
   "slug": "red-land-high-school",
   "weeks": [
@@ -6347,9 +6347,9 @@
       },
       "lunch": {
         "entree": [
-          "Turkey Barbacoa w/ Cheese Soft Tacos",
           "Cubano Flatbread Sandwich",
           "Pulled Pork Cubano Eggoji Sandwich",
+          "Turkey Barbacoa w/ Cheese Soft Tacos",
           "Corn & Pico Salsa",
           "Cilantro Lime Rice"
         ],
@@ -6362,13 +6362,13 @@
           "Egg Chef Salad",
           "Dinner Roll",
           "Strawberry & Yogurt Parfait",
-          "Garden Salad w/ Cheese",
           "Spinach & Romaine Chicken & Cheese Salad",
+          "Garden Salad w/ Cheese",
           "Turkey & Cheese BaBoom Sub"
         ],
         "vegetable": [
-          "Sweet Golden Corn",
           "BBQ Black Beans",
+          "Sweet Golden Corn",
           "Red Peppers Fresh"
         ],
         "fruit": [
@@ -6827,25 +6827,6 @@
         },
         "lunch": {
           "entree": {
-            "Turkey Barbacoa w/ Cheese Soft Tacos": {
-              "calories": 300.0,
-              "g_fat": 12.0,
-              "g_saturated_fat": 4.5,
-              "g_trans_fat": 0.0,
-              "mg_cholesterol": 52.0,
-              "mg_sodium": 680.0,
-              "g_carbs": 31.0,
-              "g_fiber": 3.0,
-              "g_sugar": 2.0,
-              "g_added_sugar": 1.0,
-              "g_protein": 18.0,
-              "mcg_vitamin_d": 0.0,
-              "mg_calcium": 220.0,
-              "mg_iron": 2.4,
-              "mg_potassium": 310.0,
-              "mg_vitamin_c": 0.0,
-              "serving_size": "2 each"
-            },
             "Cubano Flatbread Sandwich": {
               "calories": 380.0,
               "g_fat": 18.0,
@@ -6883,6 +6864,25 @@
               "mg_potassium": 330.0,
               "mg_vitamin_c": 0.0,
               "serving_size": "1 sandwich"
+            },
+            "Turkey Barbacoa w/ Cheese Soft Tacos": {
+              "calories": 300.0,
+              "g_fat": 12.0,
+              "g_saturated_fat": 4.5,
+              "g_trans_fat": 0.0,
+              "mg_cholesterol": 52.0,
+              "mg_sodium": 680.0,
+              "g_carbs": 31.0,
+              "g_fiber": 3.0,
+              "g_sugar": 2.0,
+              "g_added_sugar": 1.0,
+              "g_protein": 18.0,
+              "mcg_vitamin_d": 0.0,
+              "mg_calcium": 220.0,
+              "mg_iron": 2.4,
+              "mg_potassium": 310.0,
+              "mg_vitamin_c": 0.0,
+              "serving_size": "2 each"
             },
             "Corn & Pico Salsa": {
               "calories": 25.0,
@@ -7057,25 +7057,6 @@
               "mg_vitamin_c": 32.0,
               "serving_size": "1 serving"
             },
-            "Garden Salad w/ Cheese": {
-              "calories": 230.0,
-              "g_fat": 16.0,
-              "g_saturated_fat": 10.0,
-              "g_trans_fat": 0.5,
-              "mg_cholesterol": 46.0,
-              "mg_sodium": 390.0,
-              "g_carbs": 8.0,
-              "g_fiber": 2.0,
-              "g_sugar": 4.0,
-              "g_added_sugar": 0.0,
-              "g_protein": 14.0,
-              "mcg_vitamin_d": 0.0,
-              "mg_calcium": 430.0,
-              "mg_iron": 0.7,
-              "mg_potassium": 370.0,
-              "mg_vitamin_c": 8.0,
-              "serving_size": "1 each"
-            },
             "Spinach & Romaine Chicken & Cheese Salad": {
               "calories": 140.0,
               "g_fat": 7.0,
@@ -7093,6 +7074,25 @@
               "mg_iron": 1.1,
               "mg_potassium": 400.0,
               "mg_vitamin_c": 6.0,
+              "serving_size": "1 each"
+            },
+            "Garden Salad w/ Cheese": {
+              "calories": 230.0,
+              "g_fat": 16.0,
+              "g_saturated_fat": 10.0,
+              "g_trans_fat": 0.5,
+              "mg_cholesterol": 46.0,
+              "mg_sodium": 390.0,
+              "g_carbs": 8.0,
+              "g_fiber": 2.0,
+              "g_sugar": 4.0,
+              "g_added_sugar": 0.0,
+              "g_protein": 14.0,
+              "mcg_vitamin_d": 0.0,
+              "mg_calcium": 430.0,
+              "mg_iron": 0.7,
+              "mg_potassium": 370.0,
+              "mg_vitamin_c": 8.0,
               "serving_size": "1 each"
             },
             "Turkey & Cheese BaBoom Sub": {
@@ -7116,24 +7116,6 @@
             }
           },
           "vegetable": {
-            "Sweet Golden Corn": {
-              "calories": 70.0,
-              "g_fat": 0.5,
-              "g_saturated_fat": 0.0,
-              "g_trans_fat": 0.0,
-              "mg_cholesterol": 0.0,
-              "mg_sodium": 0.0,
-              "g_carbs": 17.0,
-              "g_fiber": 2.0,
-              "g_sugar": 2.0,
-              "g_protein": 2.0,
-              "mcg_vitamin_d": 0.0,
-              "mg_calcium": 0.0,
-              "mg_iron": 0.3,
-              "mg_potassium": 170.0,
-              "mg_vitamin_c": 5.0,
-              "serving_size": "0.5 cups"
-            },
             "BBQ Black Beans": {
               "calories": 140.0,
               "g_fat": 0.5,
@@ -7151,6 +7133,24 @@
               "mg_iron": 1.7,
               "mg_potassium": 500.0,
               "mg_vitamin_c": 2.0,
+              "serving_size": "0.5 cups"
+            },
+            "Sweet Golden Corn": {
+              "calories": 70.0,
+              "g_fat": 0.5,
+              "g_saturated_fat": 0.0,
+              "g_trans_fat": 0.0,
+              "mg_cholesterol": 0.0,
+              "mg_sodium": 0.0,
+              "g_carbs": 17.0,
+              "g_fiber": 2.0,
+              "g_sugar": 2.0,
+              "g_protein": 2.0,
+              "mcg_vitamin_d": 0.0,
+              "mg_calcium": 0.0,
+              "mg_iron": 0.3,
+              "mg_potassium": 170.0,
+              "mg_vitamin_c": 5.0,
               "serving_size": "0.5 cups"
             },
             "Red Peppers Fresh": {
@@ -7334,8 +7334,8 @@
           "Egg Chef Salad",
           "Dinner Roll",
           "Strawberry & Yogurt Parfait",
-          "Garden Salad w/ Cheese",
           "Spinach & Romaine Chicken & Cheese Salad",
+          "Garden Salad w/ Cheese",
           "Turkey & Cheese BaBoom Sub"
         ],
         "vegetable": [
@@ -7972,25 +7972,6 @@
               "mg_vitamin_c": 32.0,
               "serving_size": "1 serving"
             },
-            "Garden Salad w/ Cheese": {
-              "calories": 230.0,
-              "g_fat": 16.0,
-              "g_saturated_fat": 10.0,
-              "g_trans_fat": 0.5,
-              "mg_cholesterol": 46.0,
-              "mg_sodium": 390.0,
-              "g_carbs": 8.0,
-              "g_fiber": 2.0,
-              "g_sugar": 4.0,
-              "g_added_sugar": 0.0,
-              "g_protein": 14.0,
-              "mcg_vitamin_d": 0.0,
-              "mg_calcium": 430.0,
-              "mg_iron": 0.7,
-              "mg_potassium": 370.0,
-              "mg_vitamin_c": 8.0,
-              "serving_size": "1 each"
-            },
             "Spinach & Romaine Chicken & Cheese Salad": {
               "calories": 140.0,
               "g_fat": 7.0,
@@ -8008,6 +7989,25 @@
               "mg_iron": 1.1,
               "mg_potassium": 400.0,
               "mg_vitamin_c": 6.0,
+              "serving_size": "1 each"
+            },
+            "Garden Salad w/ Cheese": {
+              "calories": 230.0,
+              "g_fat": 16.0,
+              "g_saturated_fat": 10.0,
+              "g_trans_fat": 0.5,
+              "mg_cholesterol": 46.0,
+              "mg_sodium": 390.0,
+              "g_carbs": 8.0,
+              "g_fiber": 2.0,
+              "g_sugar": 4.0,
+              "g_added_sugar": 0.0,
+              "g_protein": 14.0,
+              "mcg_vitamin_d": 0.0,
+              "mg_calcium": 430.0,
+              "mg_iron": 0.7,
+              "mg_potassium": 370.0,
+              "mg_vitamin_c": 8.0,
               "serving_size": "1 each"
             },
             "Turkey & Cheese BaBoom Sub": {
