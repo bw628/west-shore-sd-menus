@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T23:38:30.669192Z",
+  "generated_at": "2026-12-08T21:47:48.830618Z",
   "school": "Red Mill Primary School",
   "slug": "redmill-elementary",
   "weeks": [
@@ -4805,7 +4805,7 @@
           "Peanut Butter & Grape Jelly Uncrustable"
         ],
         "express": [
-          "Chicken & Cheese Salad",
+          "All-American Cobb Salad",
           "Dinner Roll",
           "Build Your Own Nacho Pack"
         ],
@@ -5410,22 +5410,22 @@
             }
           },
           "express": {
-            "Chicken & Cheese Salad": {
-              "calories": 140.0,
-              "g_fat": 7.0,
-              "g_saturated_fat": 3.5,
+            "All-American Cobb Salad": {
+              "calories": 190.0,
+              "g_fat": 11.0,
+              "g_saturated_fat": 5.0,
               "g_trans_fat": 0.0,
-              "mg_cholesterol": 46.0,
-              "mg_sodium": 180.0,
-              "g_carbs": 4.0,
+              "mg_cholesterol": 145.0,
+              "mg_sodium": 430.0,
+              "g_carbs": 5.0,
               "g_fiber": 1.0,
               "g_sugar": 2.0,
-              "g_added_sugar": 0.0,
-              "g_protein": 16.0,
-              "mcg_vitamin_d": 0.0,
+              "g_added_sugar": 1.0,
+              "g_protein": 17.0,
+              "mcg_vitamin_d": 0.5,
               "mg_calcium": 130.0,
-              "mg_iron": 0.7,
-              "mg_potassium": 250.0,
+              "mg_iron": 1.1,
+              "mg_potassium": 360.0,
               "mg_vitamin_c": 0.0,
               "serving_size": "1 each"
             },
@@ -5834,7 +5834,7 @@
           "Peanut Butter & Grape Jelly Uncrustable"
         ],
         "express": [
-          "Chicken & Cheese Salad",
+          "All-American Cobb Salad",
           "Dinner Roll",
           "Build Your Own Nacho Pack"
         ],
@@ -6405,22 +6405,22 @@
             }
           },
           "express": {
-            "Chicken & Cheese Salad": {
-              "calories": 140.0,
-              "g_fat": 7.0,
-              "g_saturated_fat": 3.5,
+            "All-American Cobb Salad": {
+              "calories": 190.0,
+              "g_fat": 11.0,
+              "g_saturated_fat": 5.0,
               "g_trans_fat": 0.0,
-              "mg_cholesterol": 46.0,
-              "mg_sodium": 180.0,
-              "g_carbs": 4.0,
+              "mg_cholesterol": 145.0,
+              "mg_sodium": 430.0,
+              "g_carbs": 5.0,
               "g_fiber": 1.0,
               "g_sugar": 2.0,
-              "g_added_sugar": 0.0,
-              "g_protein": 16.0,
-              "mcg_vitamin_d": 0.0,
+              "g_added_sugar": 1.0,
+              "g_protein": 17.0,
+              "mcg_vitamin_d": 0.5,
               "mg_calcium": 130.0,
-              "mg_iron": 0.7,
-              "mg_potassium": 250.0,
+              "mg_iron": 1.1,
+              "mg_potassium": 360.0,
               "mg_vitamin_c": 0.0,
               "serving_size": "1 each"
             },
@@ -6852,7 +6852,7 @@
           "Peanut Butter & Grape Jelly Uncrustable"
         ],
         "express": [
-          "Chicken & Cheese Salad",
+          "All-American Cobb Salad",
           "Dinner Roll",
           "Build Your Own Nacho Pack"
         ],
@@ -7479,22 +7479,22 @@
             }
           },
           "express": {
-            "Chicken & Cheese Salad": {
-              "calories": 140.0,
-              "g_fat": 7.0,
-              "g_saturated_fat": 3.5,
+            "All-American Cobb Salad": {
+              "calories": 190.0,
+              "g_fat": 11.0,
+              "g_saturated_fat": 5.0,
               "g_trans_fat": 0.0,
-              "mg_cholesterol": 46.0,
-              "mg_sodium": 180.0,
-              "g_carbs": 4.0,
+              "mg_cholesterol": 145.0,
+              "mg_sodium": 430.0,
+              "g_carbs": 5.0,
               "g_fiber": 1.0,
               "g_sugar": 2.0,
-              "g_added_sugar": 0.0,
-              "g_protein": 16.0,
-              "mcg_vitamin_d": 0.0,
+              "g_added_sugar": 1.0,
+              "g_protein": 17.0,
+              "mcg_vitamin_d": 0.5,
               "mg_calcium": 130.0,
-              "mg_iron": 0.7,
-              "mg_potassium": 250.0,
+              "mg_iron": 1.1,
+              "mg_potassium": 360.0,
               "mg_vitamin_c": 0.0,
               "serving_size": "1 each"
             },
@@ -7902,7 +7902,7 @@
           "Peanut Butter & Grape Jelly Uncrustable"
         ],
         "express": [
-          "Chicken & Cheese Salad",
+          "All-American Cobb Salad",
           "Dinner Roll",
           "Build Your Own Nacho Pack"
         ],
@@ -8471,22 +8471,22 @@
             }
           },
           "express": {
-            "Chicken & Cheese Salad": {
-              "calories": 140.0,
-              "g_fat": 7.0,
-              "g_saturated_fat": 3.5,
+            "All-American Cobb Salad": {
+              "calories": 190.0,
+              "g_fat": 11.0,
+              "g_saturated_fat": 5.0,
               "g_trans_fat": 0.0,
-              "mg_cholesterol": 46.0,
-              "mg_sodium": 180.0,
-              "g_carbs": 4.0,
+              "mg_cholesterol": 145.0,
+              "mg_sodium": 430.0,
+              "g_carbs": 5.0,
               "g_fiber": 1.0,
               "g_sugar": 2.0,
-              "g_added_sugar": 0.0,
-              "g_protein": 16.0,
-              "mcg_vitamin_d": 0.0,
+              "g_added_sugar": 1.0,
+              "g_protein": 17.0,
+              "mcg_vitamin_d": 0.5,
               "mg_calcium": 130.0,
-              "mg_iron": 0.7,
-              "mg_potassium": 250.0,
+              "mg_iron": 1.1,
+              "mg_potassium": 360.0,
               "mg_vitamin_c": 0.0,
               "serving_size": "1 each"
             },
@@ -8891,7 +8891,7 @@
           "Peanut Butter & Grape Jelly Uncrustable"
         ],
         "express": [
-          "Chicken & Cheese Salad",
+          "All-American Cobb Salad",
           "Dinner Roll",
           "Build Your Own Nacho Pack"
         ],
@@ -9384,22 +9384,22 @@
             }
           },
           "express": {
-            "Chicken & Cheese Salad": {
-              "calories": 140.0,
-              "g_fat": 7.0,
-              "g_saturated_fat": 3.5,
+            "All-American Cobb Salad": {
+              "calories": 190.0,
+              "g_fat": 11.0,
+              "g_saturated_fat": 5.0,
               "g_trans_fat": 0.0,
-              "mg_cholesterol": 46.0,
-              "mg_sodium": 180.0,
-              "g_carbs": 4.0,
+              "mg_cholesterol": 145.0,
+              "mg_sodium": 430.0,
+              "g_carbs": 5.0,
               "g_fiber": 1.0,
               "g_sugar": 2.0,
-              "g_added_sugar": 0.0,
-              "g_protein": 16.0,
-              "mcg_vitamin_d": 0.0,
+              "g_added_sugar": 1.0,
+              "g_protein": 17.0,
+              "mcg_vitamin_d": 0.5,
               "mg_calcium": 130.0,
-              "mg_iron": 0.7,
-              "mg_potassium": 250.0,
+              "mg_iron": 1.1,
+              "mg_potassium": 360.0,
               "mg_vitamin_c": 0.0,
               "serving_size": "1 each"
             },

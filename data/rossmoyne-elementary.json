@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T23:38:31.521104Z",
+  "generated_at": "2026-12-08T21:47:49.534880Z",
   "school": "Rossmoyne Primary School",
   "slug": "rossmoyne-elementary",
   "weeks": [
@@ -611,7 +611,7 @@
         ],
         "condiments": [],
         "milk": [
-          "Chocolate Skim Milk",
+          "1% Chocolate Milk",
           "1% Milk",
           "Skim Chocolate Lactose Free Milk"
         ]
@@ -623,7 +623,7 @@
           "Pancake Syrup"
         ],
         "daily_serve": [
-          "Peanut Butter & Grape Jelly Uncrustable"
+          "PBJ Uncrustable Sandwich, Goldfish & Cheese Stick Pack"
         ],
         "express": [
           "Egg Chef Salad",
@@ -643,7 +643,7 @@
         ],
         "condiments": [],
         "milk": [
-          "Chocolate Skim Milk",
+          "1% Chocolate Milk",
           "1% Milk",
           "Skim Chocolate Lactose Free Milk"
         ]
@@ -863,21 +863,21 @@
             }
           },
           "milk": {
-            "Chocolate Skim Milk": {
-              "calories": 110.0,
-              "g_fat": 0.0,
-              "g_saturated_fat": 0.0,
+            "1% Chocolate Milk": {
+              "calories": 150.0,
+              "g_fat": 2.5,
+              "g_saturated_fat": 1.5,
               "g_trans_fat": 0.0,
-              "mg_cholesterol": 5.0,
-              "mg_sodium": 210.0,
-              "g_carbs": 19.0,
+              "mg_cholesterol": 10.0,
+              "mg_sodium": 220.0,
+              "g_carbs": 24.0,
               "g_fiber": 0.0,
-              "g_sugar": 18.0,
-              "g_added_sugar": 7.0,
+              "g_sugar": 22.0,
+              "g_added_sugar": 10.0,
               "g_protein": 8.0,
               "mcg_vitamin_d": 2.0,
               "mg_calcium": 330.0,
-              "mg_iron": 0.0,
+              "mg_iron": 0.4,
               "mg_potassium": 380.0,
               "serving_size": "1 carton"
             },
@@ -977,24 +977,24 @@
             }
           },
           "daily_serve": {
-            "Peanut Butter & Grape Jelly Uncrustable": {
-              "calories": 600.0,
-              "g_fat": 33.0,
+            "PBJ Uncrustable Sandwich, Goldfish & Cheese Stick Pack": {
+              "calories": 480.0,
+              "g_fat": 25.0,
               "g_saturated_fat": 7.0,
               "g_trans_fat": 0.0,
-              "mg_cholesterol": 0.0,
-              "mg_sodium": 530.0,
-              "g_carbs": 64.0,
-              "g_fiber": 0.0,
-              "g_sugar": 30.0,
-              "g_added_sugar": 26.0,
-              "g_protein": 18.0,
+              "mg_cholesterol": 18.0,
+              "mg_sodium": 640.0,
+              "g_carbs": 47.0,
+              "g_fiber": 5.0,
+              "g_sugar": 15.0,
+              "g_added_sugar": 12.0,
+              "g_protein": 17.0,
               "mcg_vitamin_d": 0.0,
-              "mg_calcium": 90.0,
+              "mg_calcium": 260.0,
               "mg_iron": 1.8,
-              "mg_potassium": 470.0,
+              "mg_potassium": 350.0,
               "mg_vitamin_c": 0.0,
-              "serving_size": "1 each"
+              "serving_size": "1 package"
             }
           },
           "express": {
@@ -1188,21 +1188,21 @@
             }
           },
           "milk": {
-            "Chocolate Skim Milk": {
-              "calories": 110.0,
-              "g_fat": 0.0,
-              "g_saturated_fat": 0.0,
+            "1% Chocolate Milk": {
+              "calories": 150.0,
+              "g_fat": 2.5,
+              "g_saturated_fat": 1.5,
               "g_trans_fat": 0.0,
-              "mg_cholesterol": 5.0,
-              "mg_sodium": 210.0,
-              "g_carbs": 19.0,
+              "mg_cholesterol": 10.0,
+              "mg_sodium": 220.0,
+              "g_carbs": 24.0,
               "g_fiber": 0.0,
-              "g_sugar": 18.0,
-              "g_added_sugar": 7.0,
+              "g_sugar": 22.0,
+              "g_added_sugar": 10.0,
               "g_protein": 8.0,
               "mcg_vitamin_d": 2.0,
               "mg_calcium": 330.0,
-              "mg_iron": 0.0,
+              "mg_iron": 0.4,
               "mg_potassium": 380.0,
               "serving_size": "1 carton"
             },
@@ -1264,7 +1264,7 @@
         ],
         "condiments": [],
         "milk": [
-          "Chocolate Skim Milk",
+          "1% Chocolate Milk",
           "1% Milk",
           "Skim Chocolate Lactose Free Milk"
         ]
@@ -1275,7 +1275,7 @@
           "Fried Rice w/ Vegetables"
         ],
         "daily_serve": [
-          "Peanut Butter & Grape Jelly Uncrustable"
+          "PBJ Uncrustable Sandwich, Goldfish & Cheese Stick Pack"
         ],
         "express": [
           "Egg Chef Salad",
@@ -1290,11 +1290,12 @@
         "fruit": [
           "Fresh Apple Slices",
           "Fresh Orange",
+          "Fresh Apple Wedges",
           "Fresh Grapes"
         ],
         "condiments": [],
         "milk": [
-          "Chocolate Skim Milk",
+          "1% Chocolate Milk",
           "1% Milk",
           "Skim Chocolate Lactose Free Milk"
         ]
@@ -1478,21 +1479,21 @@
             }
           },
           "milk": {
-            "Chocolate Skim Milk": {
-              "calories": 110.0,
-              "g_fat": 0.0,
-              "g_saturated_fat": 0.0,
+            "1% Chocolate Milk": {
+              "calories": 150.0,
+              "g_fat": 2.5,
+              "g_saturated_fat": 1.5,
               "g_trans_fat": 0.0,
-              "mg_cholesterol": 5.0,
-              "mg_sodium": 210.0,
-              "g_carbs": 19.0,
+              "mg_cholesterol": 10.0,
+              "mg_sodium": 220.0,
+              "g_carbs": 24.0,
               "g_fiber": 0.0,
-              "g_sugar": 18.0,
-              "g_added_sugar": 7.0,
+              "g_sugar": 22.0,
+              "g_added_sugar": 10.0,
               "g_protein": 8.0,
               "mcg_vitamin_d": 2.0,
               "mg_calcium": 330.0,
-              "mg_iron": 0.0,
+              "mg_iron": 0.4,
               "mg_potassium": 380.0,
               "serving_size": "1 carton"
             },
@@ -1574,24 +1575,24 @@
             }
           },
           "daily_serve": {
-            "Peanut Butter & Grape Jelly Uncrustable": {
-              "calories": 600.0,
-              "g_fat": 33.0,
+            "PBJ Uncrustable Sandwich, Goldfish & Cheese Stick Pack": {
+              "calories": 480.0,
+              "g_fat": 25.0,
               "g_saturated_fat": 7.0,
               "g_trans_fat": 0.0,
-              "mg_cholesterol": 0.0,
-              "mg_sodium": 530.0,
-              "g_carbs": 64.0,
-              "g_fiber": 0.0,
-              "g_sugar": 30.0,
-              "g_added_sugar": 26.0,
-              "g_protein": 18.0,
+              "mg_cholesterol": 18.0,
+              "mg_sodium": 640.0,
+              "g_carbs": 47.0,
+              "g_fiber": 5.0,
+              "g_sugar": 15.0,
+              "g_added_sugar": 12.0,
+              "g_protein": 17.0,
               "mcg_vitamin_d": 0.0,
-              "mg_calcium": 90.0,
+              "mg_calcium": 260.0,
               "mg_iron": 1.8,
-              "mg_potassium": 470.0,
+              "mg_potassium": 350.0,
               "mg_vitamin_c": 0.0,
-              "serving_size": "1 each"
+              "serving_size": "1 package"
             }
           },
           "express": {
@@ -1745,6 +1746,24 @@
               "mg_vitamin_c": 53.0,
               "serving_size": "1 each"
             },
+            "Fresh Apple Wedges": {
+              "calories": 30.0,
+              "g_fat": 0.0,
+              "g_saturated_fat": 0.0,
+              "g_trans_fat": 0.0,
+              "mg_cholesterol": 0.0,
+              "mg_sodium": 0.0,
+              "g_carbs": 8.0,
+              "g_fiber": 1.0,
+              "g_sugar": 6.0,
+              "g_protein": 0.0,
+              "mcg_vitamin_d": 0.0,
+              "mg_calcium": 10.0,
+              "mg_iron": 0.1,
+              "mg_potassium": 65.0,
+              "mg_vitamin_c": 3.0,
+              "serving_size": "4 wedge"
+            },
             "Fresh Grapes": {
               "calories": 60.0,
               "g_fat": 0.0,
@@ -1765,21 +1784,21 @@
             }
           },
           "milk": {
-            "Chocolate Skim Milk": {
-              "calories": 110.0,
-              "g_fat": 0.0,
-              "g_saturated_fat": 0.0,
+            "1% Chocolate Milk": {
+              "calories": 150.0,
+              "g_fat": 2.5,
+              "g_saturated_fat": 1.5,
               "g_trans_fat": 0.0,
-              "mg_cholesterol": 5.0,
-              "mg_sodium": 210.0,
-              "g_carbs": 19.0,
+              "mg_cholesterol": 10.0,
+              "mg_sodium": 220.0,
+              "g_carbs": 24.0,
               "g_fiber": 0.0,
-              "g_sugar": 18.0,
-              "g_added_sugar": 7.0,
+              "g_sugar": 22.0,
+              "g_added_sugar": 10.0,
               "g_protein": 8.0,
               "mcg_vitamin_d": 2.0,
               "mg_calcium": 330.0,
-              "mg_iron": 0.0,
+              "mg_iron": 0.4,
               "mg_potassium": 380.0,
               "serving_size": "1 carton"
             },
@@ -1826,7 +1845,6 @@
       "breakfast": {
         "entree": [
           "Blueberry Muffin Top",
-          "Giant Vanilla Goldfish Grahams",
           "Country Chicken & Cheese Biscuit"
         ],
         "daily_serve": [
@@ -1843,7 +1861,7 @@
         ],
         "condiments": [],
         "milk": [
-          "Chocolate Skim Milk",
+          "1% Chocolate Milk",
           "1% Milk",
           "Skim Chocolate Lactose Free Milk"
         ]
@@ -1854,7 +1872,7 @@
           "Fresh Garlic Knot"
         ],
         "daily_serve": [
-          "Peanut Butter & Grape Jelly Uncrustable"
+          "PBJ Uncrustable Sandwich, Goldfish & Cheese Stick Pack"
         ],
         "express": [
           "Egg Chef Salad",
@@ -1874,7 +1892,7 @@
         ],
         "condiments": [],
         "milk": [
-          "Chocolate Skim Milk",
+          "1% Chocolate Milk",
           "1% Milk",
           "Skim Chocolate Lactose Free Milk"
         ]
@@ -1900,25 +1918,6 @@
               "mg_potassium": 60.0,
               "mg_vitamin_c": 0.0,
               "serving_size": "1 muffin"
-            },
-            "Giant Vanilla Goldfish Grahams": {
-              "calories": 120.0,
-              "g_fat": 4.0,
-              "g_saturated_fat": 1.0,
-              "g_trans_fat": 0.0,
-              "mg_cholesterol": 0.0,
-              "mg_sodium": 105.0,
-              "g_carbs": 19.0,
-              "g_fiber": 1.0,
-              "g_sugar": 7.0,
-              "g_added_sugar": 7.0,
-              "g_protein": 1.0,
-              "mcg_vitamin_d": 0.0,
-              "mg_calcium": 100.0,
-              "mg_iron": 2.1,
-              "mg_potassium": 40.0,
-              "mg_vitamin_c": 3.0,
-              "serving_size": "1 package"
             },
             "Country Chicken & Cheese Biscuit": {
               "calories": 340.0,
@@ -2096,21 +2095,21 @@
             }
           },
           "milk": {
-            "Chocolate Skim Milk": {
-              "calories": 110.0,
-              "g_fat": 0.0,
-              "g_saturated_fat": 0.0,
+            "1% Chocolate Milk": {
+              "calories": 150.0,
+              "g_fat": 2.5,
+              "g_saturated_fat": 1.5,
               "g_trans_fat": 0.0,
-              "mg_cholesterol": 5.0,
-              "mg_sodium": 210.0,
-              "g_carbs": 19.0,
+              "mg_cholesterol": 10.0,
+              "mg_sodium": 220.0,
+              "g_carbs": 24.0,
               "g_fiber": 0.0,
-              "g_sugar": 18.0,
-              "g_added_sugar": 7.0,
+              "g_sugar": 22.0,
+              "g_added_sugar": 10.0,
               "g_protein": 8.0,
               "mcg_vitamin_d": 2.0,
               "mg_calcium": 330.0,
-              "mg_iron": 0.0,
+              "mg_iron": 0.4,
               "mg_potassium": 380.0,
               "serving_size": "1 carton"
             },
@@ -2193,24 +2192,24 @@
             }
           },
           "daily_serve": {
-            "Peanut Butter & Grape Jelly Uncrustable": {
-              "calories": 600.0,
-              "g_fat": 33.0,
+            "PBJ Uncrustable Sandwich, Goldfish & Cheese Stick Pack": {
+              "calories": 480.0,
+              "g_fat": 25.0,
               "g_saturated_fat": 7.0,
               "g_trans_fat": 0.0,
-              "mg_cholesterol": 0.0,
-              "mg_sodium": 530.0,
-              "g_carbs": 64.0,
-              "g_fiber": 0.0,
-              "g_sugar": 30.0,
-              "g_added_sugar": 26.0,
-              "g_protein": 18.0,
+              "mg_cholesterol": 18.0,
+              "mg_sodium": 640.0,
+              "g_carbs": 47.0,
+              "g_fiber": 5.0,
+              "g_sugar": 15.0,
+              "g_added_sugar": 12.0,
+              "g_protein": 17.0,
               "mcg_vitamin_d": 0.0,
-              "mg_calcium": 90.0,
+              "mg_calcium": 260.0,
               "mg_iron": 1.8,
-              "mg_potassium": 470.0,
+              "mg_potassium": 350.0,
               "mg_vitamin_c": 0.0,
-              "serving_size": "1 each"
+              "serving_size": "1 package"
             }
           },
           "express": {
@@ -2404,21 +2403,21 @@
             }
           },
           "milk": {
-            "Chocolate Skim Milk": {
-              "calories": 110.0,
-              "g_fat": 0.0,
-              "g_saturated_fat": 0.0,
+            "1% Chocolate Milk": {
+              "calories": 150.0,
+              "g_fat": 2.5,
+              "g_saturated_fat": 1.5,
               "g_trans_fat": 0.0,
-              "mg_cholesterol": 5.0,
-              "mg_sodium": 210.0,
-              "g_carbs": 19.0,
+              "mg_cholesterol": 10.0,
+              "mg_sodium": 220.0,
+              "g_carbs": 24.0,
               "g_fiber": 0.0,
-              "g_sugar": 18.0,
-              "g_added_sugar": 7.0,
+              "g_sugar": 22.0,
+              "g_added_sugar": 10.0,
               "g_protein": 8.0,
               "mcg_vitamin_d": 2.0,
               "mg_calcium": 330.0,
-              "mg_iron": 0.0,
+              "mg_iron": 0.4,
               "mg_potassium": 380.0,
               "serving_size": "1 carton"
             },
@@ -2465,7 +2464,8 @@
       "breakfast": {
         "entree": [
           "Eggo Maple Mini Pancakes",
-          "Trix Cereal Bar"
+          "Trix Cereal Bar",
+          "Giant Vanilla Goldfish Grahams"
         ],
         "daily_serve": [
           "Cocoa Puffs Cereal",
@@ -2480,7 +2480,7 @@
         ],
         "condiments": [],
         "milk": [
-          "Chocolate Skim Milk",
+          "1% Chocolate Milk",
           "1% Milk",
           "Skim Chocolate Lactose Free Milk"
         ]
@@ -2491,7 +2491,7 @@
           "Cheese French Bread Pizza"
         ],
         "daily_serve": [
-          "Peanut Butter & Grape Jelly Uncrustable"
+          "PBJ Uncrustable Sandwich, Goldfish & Cheese Stick Pack"
         ],
         "express": [
           "Egg Chef Salad",
@@ -2509,7 +2509,7 @@
         ],
         "condiments": [],
         "milk": [
-          "Chocolate Skim Milk",
+          "1% Chocolate Milk",
           "1% Milk",
           "Skim Chocolate Lactose Free Milk"
         ]
@@ -2553,6 +2553,25 @@
               "mg_potassium": 70.0,
               "mg_vitamin_c": 4.0,
               "serving_size": "1 each"
+            },
+            "Giant Vanilla Goldfish Grahams": {
+              "calories": 120.0,
+              "g_fat": 4.0,
+              "g_saturated_fat": 1.0,
+              "g_trans_fat": 0.0,
+              "mg_cholesterol": 0.0,
+              "mg_sodium": 105.0,
+              "g_carbs": 19.0,
+              "g_fiber": 1.0,
+              "g_sugar": 7.0,
+              "g_added_sugar": 7.0,
+              "g_protein": 1.0,
+              "mcg_vitamin_d": 0.0,
+              "mg_calcium": 100.0,
+              "mg_iron": 2.1,
+              "mg_potassium": 40.0,
+              "mg_vitamin_c": 3.0,
+              "serving_size": "1 package"
             }
           },
           "daily_serve": {
@@ -2692,21 +2711,21 @@
             }
           },
           "milk": {
-            "Chocolate Skim Milk": {
-              "calories": 110.0,
-              "g_fat": 0.0,
-              "g_saturated_fat": 0.0,
+            "1% Chocolate Milk": {
+              "calories": 150.0,
+              "g_fat": 2.5,
+              "g_saturated_fat": 1.5,
               "g_trans_fat": 0.0,
-              "mg_cholesterol": 5.0,
-              "mg_sodium": 210.0,
-              "g_carbs": 19.0,
+              "mg_cholesterol": 10.0,
+              "mg_sodium": 220.0,
+              "g_carbs": 24.0,
               "g_fiber": 0.0,
-              "g_sugar": 18.0,
-              "g_added_sugar": 7.0,
+              "g_sugar": 22.0,
+              "g_added_sugar": 10.0,
               "g_protein": 8.0,
               "mcg_vitamin_d": 2.0,
               "mg_calcium": 330.0,
-              "mg_iron": 0.0,
+              "mg_iron": 0.4,
               "mg_potassium": 380.0,
               "serving_size": "1 carton"
             },
@@ -2788,24 +2807,24 @@
             }
           },
           "daily_serve": {
-            "Peanut Butter & Grape Jelly Uncrustable": {
-              "calories": 600.0,
-              "g_fat": 33.0,
+            "PBJ Uncrustable Sandwich, Goldfish & Cheese Stick Pack": {
+              "calories": 480.0,
+              "g_fat": 25.0,
               "g_saturated_fat": 7.0,
               "g_trans_fat": 0.0,
-              "mg_cholesterol": 0.0,
-              "mg_sodium": 530.0,
-              "g_carbs": 64.0,
-              "g_fiber": 0.0,
-              "g_sugar": 30.0,
-              "g_added_sugar": 26.0,
-              "g_protein": 18.0,
+              "mg_cholesterol": 18.0,
+              "mg_sodium": 640.0,
+              "g_carbs": 47.0,
+              "g_fiber": 5.0,
+              "g_sugar": 15.0,
+              "g_added_sugar": 12.0,
+              "g_protein": 17.0,
               "mcg_vitamin_d": 0.0,
-              "mg_calcium": 90.0,
+              "mg_calcium": 260.0,
               "mg_iron": 1.8,
-              "mg_potassium": 470.0,
+              "mg_potassium": 350.0,
               "mg_vitamin_c": 0.0,
-              "serving_size": "1 each"
+              "serving_size": "1 package"
             }
           },
           "express": {
@@ -2962,21 +2981,21 @@
             }
           },
           "milk": {
-            "Chocolate Skim Milk": {
-              "calories": 110.0,
-              "g_fat": 0.0,
-              "g_saturated_fat": 0.0,
+            "1% Chocolate Milk": {
+              "calories": 150.0,
+              "g_fat": 2.5,
+              "g_saturated_fat": 1.5,
               "g_trans_fat": 0.0,
-              "mg_cholesterol": 5.0,
-              "mg_sodium": 210.0,
-              "g_carbs": 19.0,
+              "mg_cholesterol": 10.0,
+              "mg_sodium": 220.0,
+              "g_carbs": 24.0,
               "g_fiber": 0.0,
-              "g_sugar": 18.0,
-              "g_added_sugar": 7.0,
+              "g_sugar": 22.0,
+              "g_added_sugar": 10.0,
               "g_protein": 8.0,
               "mcg_vitamin_d": 2.0,
               "mg_calcium": 330.0,
-              "mg_iron": 0.0,
+              "mg_iron": 0.4,
               "mg_potassium": 380.0,
               "serving_size": "1 carton"
             },
@@ -3080,7 +3099,7 @@
         ],
         "condiments": [],
         "milk": [
-          "Chocolate Skim Milk",
+          "1% Chocolate Milk",
           "1% Milk",
           "Skim Chocolate Lactose Free Milk"
         ]
@@ -3092,7 +3111,6 @@
           "Marinara  Dipping Sauce"
         ],
         "daily_serve": [
-          "Peanut Butter & Grape Jelly Uncrustable",
           "PBJ Uncrustable Sandwich, Goldfish & Cheese Stick Pack"
         ],
         "express": [
@@ -3113,9 +3131,9 @@
         ],
         "condiments": [],
         "milk": [
-          "Chocolate Skim Milk",
-          "Skim Milk",
-          "1% Milk"
+          "1% Chocolate Milk",
+          "1% Milk",
+          "Skim Chocolate Lactose Free Milk"
         ]
       },
       "nutrition": {
@@ -3257,21 +3275,21 @@
             }
           },
           "milk": {
-            "Chocolate Skim Milk": {
-              "calories": 110.0,
-              "g_fat": 0.0,
-              "g_saturated_fat": 0.0,
+            "1% Chocolate Milk": {
+              "calories": 150.0,
+              "g_fat": 2.5,
+              "g_saturated_fat": 1.5,
               "g_trans_fat": 0.0,
-              "mg_cholesterol": 5.0,
-              "mg_sodium": 210.0,
-              "g_carbs": 19.0,
+              "mg_cholesterol": 10.0,
+              "mg_sodium": 220.0,
+              "g_carbs": 24.0,
               "g_fiber": 0.0,
-              "g_sugar": 18.0,
-              "g_added_sugar": 7.0,
+              "g_sugar": 22.0,
+              "g_added_sugar": 10.0,
               "g_protein": 8.0,
               "mcg_vitamin_d": 2.0,
               "mg_calcium": 330.0,
-              "mg_iron": 0.0,
+              "mg_iron": 0.4,
               "mg_potassium": 380.0,
               "serving_size": "1 carton"
             },
@@ -3372,25 +3390,6 @@
             }
           },
           "daily_serve": {
-            "Peanut Butter & Grape Jelly Uncrustable": {
-              "calories": 600.0,
-              "g_fat": 33.0,
-              "g_saturated_fat": 7.0,
-              "g_trans_fat": 0.0,
-              "mg_cholesterol": 0.0,
-              "mg_sodium": 530.0,
-              "g_carbs": 64.0,
-              "g_fiber": 0.0,
-              "g_sugar": 30.0,
-              "g_added_sugar": 26.0,
-              "g_protein": 18.0,
-              "mcg_vitamin_d": 0.0,
-              "mg_calcium": 90.0,
-              "mg_iron": 1.8,
-              "mg_potassium": 470.0,
-              "mg_vitamin_c": 0.0,
-              "serving_size": "1 each"
-            },
             "PBJ Uncrustable Sandwich, Goldfish & Cheese Stick Pack": {
               "calories": 480.0,
               "g_fat": 25.0,
@@ -3601,39 +3600,22 @@
             }
           },
           "milk": {
-            "Chocolate Skim Milk": {
-              "calories": 110.0,
-              "g_fat": 0.0,
-              "g_saturated_fat": 0.0,
+            "1% Chocolate Milk": {
+              "calories": 150.0,
+              "g_fat": 2.5,
+              "g_saturated_fat": 1.5,
               "g_trans_fat": 0.0,
-              "mg_cholesterol": 5.0,
-              "mg_sodium": 210.0,
-              "g_carbs": 19.0,
+              "mg_cholesterol": 10.0,
+              "mg_sodium": 220.0,
+              "g_carbs": 24.0,
               "g_fiber": 0.0,
-              "g_sugar": 18.0,
-              "g_added_sugar": 7.0,
+              "g_sugar": 22.0,
+              "g_added_sugar": 10.0,
               "g_protein": 8.0,
               "mcg_vitamin_d": 2.0,
               "mg_calcium": 330.0,
-              "mg_iron": 0.0,
+              "mg_iron": 0.4,
               "mg_potassium": 380.0,
-              "serving_size": "1 carton"
-            },
-            "Skim Milk": {
-              "calories": 90.0,
-              "g_fat": 0.0,
-              "g_saturated_fat": 0.0,
-              "mg_cholesterol": 5.0,
-              "mg_sodium": 105.0,
-              "g_carbs": 12.0,
-              "g_fiber": 0.0,
-              "g_sugar": 13.0,
-              "g_protein": 8.0,
-              "mcg_vitamin_d": 3.0,
-              "mg_calcium": 310.0,
-              "mg_iron": 0.1,
-              "mg_potassium": 390.0,
-              "mg_vitamin_c": 0.0,
               "serving_size": "1 carton"
             },
             "1% Milk": {
@@ -3651,6 +3633,24 @@
               "mg_iron": 0.1,
               "mg_potassium": 370.0,
               "mg_vitamin_c": 0.0,
+              "serving_size": "1 carton"
+            },
+            "Skim Chocolate Lactose Free Milk": {
+              "calories": 110.0,
+              "g_fat": 0.0,
+              "g_saturated_fat": 0.0,
+              "g_trans_fat": 0.0,
+              "mg_cholesterol": 5.0,
+              "mg_sodium": 210.0,
+              "g_carbs": 19.0,
+              "g_fiber": 0.0,
+              "g_sugar": 17.0,
+              "g_added_sugar": 6.0,
+              "g_protein": 8.0,
+              "mcg_vitamin_d": 2.0,
+              "mg_calcium": 330.0,
+              "mg_iron": 0.0,
+              "mg_potassium": 380.0,
               "serving_size": "1 carton"
             }
           }
@@ -3674,7 +3674,7 @@
         ],
         "condiments": [],
         "milk": [
-          "Chocolate Skim Milk",
+          "1% Chocolate Milk",
           "1% Milk",
           "Skim Chocolate Lactose Free Milk"
         ]
@@ -3684,7 +3684,7 @@
           "Beef Nachos"
         ],
         "daily_serve": [
-          "Peanut Butter & Grape Jelly Uncrustable"
+          "PBJ Uncrustable Sandwich, Goldfish & Cheese Stick Pack"
         ],
         "express": [
           "All-American Cobb Salad",
@@ -3704,9 +3704,9 @@
         ],
         "condiments": [],
         "milk": [
-          "Chocolate Skim Milk",
-          "Skim Milk",
-          "1% Milk"
+          "1% Chocolate Milk",
+          "1% Milk",
+          "Skim Chocolate Lactose Free Milk"
         ]
       },
       "nutrition": {
@@ -3850,21 +3850,21 @@
             }
           },
           "milk": {
-            "Chocolate Skim Milk": {
-              "calories": 110.0,
-              "g_fat": 0.0,
-              "g_saturated_fat": 0.0,
+            "1% Chocolate Milk": {
+              "calories": 150.0,
+              "g_fat": 2.5,
+              "g_saturated_fat": 1.5,
               "g_trans_fat": 0.0,
-              "mg_cholesterol": 5.0,
-              "mg_sodium": 210.0,
-              "g_carbs": 19.0,
+              "mg_cholesterol": 10.0,
+              "mg_sodium": 220.0,
+              "g_carbs": 24.0,
               "g_fiber": 0.0,
-              "g_sugar": 18.0,
-              "g_added_sugar": 7.0,
+              "g_sugar": 22.0,
+              "g_added_sugar": 10.0,
               "g_protein": 8.0,
               "mcg_vitamin_d": 2.0,
               "mg_calcium": 330.0,
-              "mg_iron": 0.0,
+              "mg_iron": 0.4,
               "mg_potassium": 380.0,
               "serving_size": "1 carton"
             },
@@ -3928,24 +3928,24 @@
             }
           },
           "daily_serve": {
-            "Peanut Butter & Grape Jelly Uncrustable": {
-              "calories": 600.0,
-              "g_fat": 33.0,
+            "PBJ Uncrustable Sandwich, Goldfish & Cheese Stick Pack": {
+              "calories": 480.0,
+              "g_fat": 25.0,
               "g_saturated_fat": 7.0,
               "g_trans_fat": 0.0,
-              "mg_cholesterol": 0.0,
-              "mg_sodium": 530.0,
-              "g_carbs": 64.0,
-              "g_fiber": 0.0,
-              "g_sugar": 30.0,
-              "g_added_sugar": 26.0,
-              "g_protein": 18.0,
+              "mg_cholesterol": 18.0,
+              "mg_sodium": 640.0,
+              "g_carbs": 47.0,
+              "g_fiber": 5.0,
+              "g_sugar": 15.0,
+              "g_added_sugar": 12.0,
+              "g_protein": 17.0,
               "mcg_vitamin_d": 0.0,
-              "mg_calcium": 90.0,
+              "mg_calcium": 260.0,
               "mg_iron": 1.8,
-              "mg_potassium": 470.0,
+              "mg_potassium": 350.0,
               "mg_vitamin_c": 0.0,
-              "serving_size": "1 each"
+              "serving_size": "1 package"
             }
           },
           "express": {
@@ -4139,39 +4139,22 @@
             }
           },
           "milk": {
-            "Chocolate Skim Milk": {
-              "calories": 110.0,
-              "g_fat": 0.0,
-              "g_saturated_fat": 0.0,
+            "1% Chocolate Milk": {
+              "calories": 150.0,
+              "g_fat": 2.5,
+              "g_saturated_fat": 1.5,
               "g_trans_fat": 0.0,
-              "mg_cholesterol": 5.0,
-              "mg_sodium": 210.0,
-              "g_carbs": 19.0,
+              "mg_cholesterol": 10.0,
+              "mg_sodium": 220.0,
+              "g_carbs": 24.0,
               "g_fiber": 0.0,
-              "g_sugar": 18.0,
-              "g_added_sugar": 7.0,
+              "g_sugar": 22.0,
+              "g_added_sugar": 10.0,
               "g_protein": 8.0,
               "mcg_vitamin_d": 2.0,
               "mg_calcium": 330.0,
-              "mg_iron": 0.0,
+              "mg_iron": 0.4,
               "mg_potassium": 380.0,
-              "serving_size": "1 carton"
-            },
-            "Skim Milk": {
-              "calories": 90.0,
-              "g_fat": 0.0,
-              "g_saturated_fat": 0.0,
-              "mg_cholesterol": 5.0,
-              "mg_sodium": 105.0,
-              "g_carbs": 12.0,
-              "g_fiber": 0.0,
-              "g_sugar": 13.0,
-              "g_protein": 8.0,
-              "mcg_vitamin_d": 3.0,
-              "mg_calcium": 310.0,
-              "mg_iron": 0.1,
-              "mg_potassium": 390.0,
-              "mg_vitamin_c": 0.0,
               "serving_size": "1 carton"
             },
             "1% Milk": {
@@ -4189,6 +4172,24 @@
               "mg_iron": 0.1,
               "mg_potassium": 370.0,
               "mg_vitamin_c": 0.0,
+              "serving_size": "1 carton"
+            },
+            "Skim Chocolate Lactose Free Milk": {
+              "calories": 110.0,
+              "g_fat": 0.0,
+              "g_saturated_fat": 0.0,
+              "g_trans_fat": 0.0,
+              "mg_cholesterol": 5.0,
+              "mg_sodium": 210.0,
+              "g_carbs": 19.0,
+              "g_fiber": 0.0,
+              "g_sugar": 17.0,
+              "g_added_sugar": 6.0,
+              "g_protein": 8.0,
+              "mcg_vitamin_d": 2.0,
+              "mg_calcium": 330.0,
+              "mg_iron": 0.0,
+              "mg_potassium": 380.0,
               "serving_size": "1 carton"
             }
           }
@@ -4211,11 +4212,12 @@
         ],
         "fruit": [
           "Applesauce",
+          "Fruit Juice",
           "Fresh Pear Half"
         ],
         "condiments": [],
         "milk": [
-          "Chocolate Skim Milk",
+          "1% Chocolate Milk",
           "1% Milk",
           "Skim Chocolate Lactose Free Milk"
         ]
@@ -4226,7 +4228,7 @@
           "Fresh Baked Breadstick"
         ],
         "daily_serve": [
-          "Peanut Butter & Grape Jelly Uncrustable"
+          "PBJ Uncrustable Sandwich, Goldfish & Cheese Stick Pack"
         ],
         "express": [
           "All-American Cobb Salad",
@@ -4245,9 +4247,9 @@
         ],
         "condiments": [],
         "milk": [
-          "Chocolate Skim Milk",
-          "Skim Milk",
-          "1% Milk"
+          "1% Chocolate Milk",
+          "1% Milk",
+          "Skim Chocolate Lactose Free Milk"
         ]
       },
       "nutrition": {
@@ -4428,6 +4430,25 @@
               "mg_vitamin_c": 10.0,
               "serving_size": "0.5 cups"
             },
+            "Fruit Juice": {
+              "calories": 70.0,
+              "g_fat": 0.0,
+              "g_saturated_fat": 0.0,
+              "g_trans_fat": 0.0,
+              "mg_cholesterol": 0.0,
+              "mg_sodium": 15.0,
+              "g_carbs": 16.0,
+              "g_fiber": 0.0,
+              "g_sugar": 15.0,
+              "g_added_sugar": 0.0,
+              "g_protein": 0.0,
+              "mcg_vitamin_d": 0.0,
+              "mg_calcium": 10.0,
+              "mg_iron": 0.2,
+              "mg_potassium": 170.0,
+              "mg_vitamin_c": 36.0,
+              "serving_size": "1 each"
+            },
             "Fresh Pear Half": {
               "calories": 50.0,
               "g_fat": 0.0,
@@ -4448,21 +4469,21 @@
             }
           },
           "milk": {
-            "Chocolate Skim Milk": {
-              "calories": 110.0,
-              "g_fat": 0.0,
-              "g_saturated_fat": 0.0,
+            "1% Chocolate Milk": {
+              "calories": 150.0,
+              "g_fat": 2.5,
+              "g_saturated_fat": 1.5,
               "g_trans_fat": 0.0,
-              "mg_cholesterol": 5.0,
-              "mg_sodium": 210.0,
-              "g_carbs": 19.0,
+              "mg_cholesterol": 10.0,
+              "mg_sodium": 220.0,
+              "g_carbs": 24.0,
               "g_fiber": 0.0,
-              "g_sugar": 18.0,
-              "g_added_sugar": 7.0,
+              "g_sugar": 22.0,
+              "g_added_sugar": 10.0,
               "g_protein": 8.0,
               "mcg_vitamin_d": 2.0,
               "mg_calcium": 330.0,
-              "mg_iron": 0.0,
+              "mg_iron": 0.4,
               "mg_potassium": 380.0,
               "serving_size": "1 carton"
             },
@@ -4545,24 +4566,24 @@
             }
           },
           "daily_serve": {
-            "Peanut Butter & Grape Jelly Uncrustable": {
-              "calories": 600.0,
-              "g_fat": 33.0,
+            "PBJ Uncrustable Sandwich, Goldfish & Cheese Stick Pack": {
+              "calories": 480.0,
+              "g_fat": 25.0,
               "g_saturated_fat": 7.0,
               "g_trans_fat": 0.0,
-              "mg_cholesterol": 0.0,
-              "mg_sodium": 530.0,
-              "g_carbs": 64.0,
-              "g_fiber": 0.0,
-              "g_sugar": 30.0,
-              "g_added_sugar": 26.0,
-              "g_protein": 18.0,
+              "mg_cholesterol": 18.0,
+              "mg_sodium": 640.0,
+              "g_carbs": 47.0,
+              "g_fiber": 5.0,
+              "g_sugar": 15.0,
+              "g_added_sugar": 12.0,
+              "g_protein": 17.0,
               "mcg_vitamin_d": 0.0,
-              "mg_calcium": 90.0,
+              "mg_calcium": 260.0,
               "mg_iron": 1.8,
-              "mg_potassium": 470.0,
+              "mg_potassium": 350.0,
               "mg_vitamin_c": 0.0,
-              "serving_size": "1 each"
+              "serving_size": "1 package"
             }
           },
           "express": {
@@ -4736,39 +4757,22 @@
             }
           },
           "milk": {
-            "Chocolate Skim Milk": {
-              "calories": 110.0,
-              "g_fat": 0.0,
-              "g_saturated_fat": 0.0,
+            "1% Chocolate Milk": {
+              "calories": 150.0,
+              "g_fat": 2.5,
+              "g_saturated_fat": 1.5,
               "g_trans_fat": 0.0,
-              "mg_cholesterol": 5.0,
-              "mg_sodium": 210.0,
-              "g_carbs": 19.0,
+              "mg_cholesterol": 10.0,
+              "mg_sodium": 220.0,
+              "g_carbs": 24.0,
               "g_fiber": 0.0,
-              "g_sugar": 18.0,
-              "g_added_sugar": 7.0,
+              "g_sugar": 22.0,
+              "g_added_sugar": 10.0,
               "g_protein": 8.0,
               "mcg_vitamin_d": 2.0,
               "mg_calcium": 330.0,
-              "mg_iron": 0.0,
+              "mg_iron": 0.4,
               "mg_potassium": 380.0,
-              "serving_size": "1 carton"
-            },
-            "Skim Milk": {
-              "calories": 90.0,
-              "g_fat": 0.0,
-              "g_saturated_fat": 0.0,
-              "mg_cholesterol": 5.0,
-              "mg_sodium": 105.0,
-              "g_carbs": 12.0,
-              "g_fiber": 0.0,
-              "g_sugar": 13.0,
-              "g_protein": 8.0,
-              "mcg_vitamin_d": 3.0,
-              "mg_calcium": 310.0,
-              "mg_iron": 0.1,
-              "mg_potassium": 390.0,
-              "mg_vitamin_c": 0.0,
               "serving_size": "1 carton"
             },
             "1% Milk": {
@@ -4787,6 +4791,24 @@
               "mg_potassium": 370.0,
               "mg_vitamin_c": 0.0,
               "serving_size": "1 carton"
+            },
+            "Skim Chocolate Lactose Free Milk": {
+              "calories": 110.0,
+              "g_fat": 0.0,
+              "g_saturated_fat": 0.0,
+              "g_trans_fat": 0.0,
+              "mg_cholesterol": 5.0,
+              "mg_sodium": 210.0,
+              "g_carbs": 19.0,
+              "g_fiber": 0.0,
+              "g_sugar": 17.0,
+              "g_added_sugar": 6.0,
+              "g_protein": 8.0,
+              "mcg_vitamin_d": 2.0,
+              "mg_calcium": 330.0,
+              "mg_iron": 0.0,
+              "mg_potassium": 380.0,
+              "serving_size": "1 carton"
             }
           }
         }
@@ -4796,7 +4818,8 @@
       "breakfast": {
         "entree": [
           "Turkey Pancake Wrap",
-          "Strawberry Nutri-Grain Bar"
+          "Strawberry Nutri-Grain Bar",
+          "Giant Vanilla Goldfish Grahams"
         ],
         "daily_serve": [
           "Cocoa Puffs Cereal",
@@ -4808,7 +4831,7 @@
         ],
         "condiments": [],
         "milk": [
-          "Chocolate Skim Milk",
+          "1% Chocolate Milk",
           "1% Milk",
           "Skim Chocolate Lactose Free Milk"
         ]
@@ -4819,7 +4842,7 @@
           "Soft Pretzel Rod"
         ],
         "daily_serve": [
-          "Peanut Butter & Grape Jelly Uncrustable"
+          "PBJ Uncrustable Sandwich, Goldfish & Cheese Stick Pack"
         ],
         "express": [
           "All-American Cobb Salad",
@@ -4838,9 +4861,9 @@
         ],
         "condiments": [],
         "milk": [
-          "Chocolate Skim Milk",
-          "Skim Milk",
-          "1% Milk"
+          "1% Chocolate Milk",
+          "1% Milk",
+          "Skim Chocolate Lactose Free Milk"
         ]
       },
       "nutrition": {
@@ -4882,6 +4905,25 @@
               "mg_iron": 2.0,
               "mg_potassium": 115.0,
               "serving_size": "1 each"
+            },
+            "Giant Vanilla Goldfish Grahams": {
+              "calories": 120.0,
+              "g_fat": 4.0,
+              "g_saturated_fat": 1.0,
+              "g_trans_fat": 0.0,
+              "mg_cholesterol": 0.0,
+              "mg_sodium": 105.0,
+              "g_carbs": 19.0,
+              "g_fiber": 1.0,
+              "g_sugar": 7.0,
+              "g_added_sugar": 7.0,
+              "g_protein": 1.0,
+              "mcg_vitamin_d": 0.0,
+              "mg_calcium": 100.0,
+              "mg_iron": 2.1,
+              "mg_potassium": 40.0,
+              "mg_vitamin_c": 3.0,
+              "serving_size": "1 package"
             }
           },
           "daily_serve": {
@@ -4965,21 +5007,21 @@
             }
           },
           "milk": {
-            "Chocolate Skim Milk": {
-              "calories": 110.0,
-              "g_fat": 0.0,
-              "g_saturated_fat": 0.0,
+            "1% Chocolate Milk": {
+              "calories": 150.0,
+              "g_fat": 2.5,
+              "g_saturated_fat": 1.5,
               "g_trans_fat": 0.0,
-              "mg_cholesterol": 5.0,
-              "mg_sodium": 210.0,
-              "g_carbs": 19.0,
+              "mg_cholesterol": 10.0,
+              "mg_sodium": 220.0,
+              "g_carbs": 24.0,
               "g_fiber": 0.0,
-              "g_sugar": 18.0,
-              "g_added_sugar": 7.0,
+              "g_sugar": 22.0,
+              "g_added_sugar": 10.0,
               "g_protein": 8.0,
               "mcg_vitamin_d": 2.0,
               "mg_calcium": 330.0,
-              "mg_iron": 0.0,
+              "mg_iron": 0.4,
               "mg_potassium": 380.0,
               "serving_size": "1 carton"
             },
@@ -5061,24 +5103,24 @@
             }
           },
           "daily_serve": {
-            "Peanut Butter & Grape Jelly Uncrustable": {
-              "calories": 600.0,
-              "g_fat": 33.0,
+            "PBJ Uncrustable Sandwich, Goldfish & Cheese Stick Pack": {
+              "calories": 480.0,
+              "g_fat": 25.0,
               "g_saturated_fat": 7.0,
               "g_trans_fat": 0.0,
-              "mg_cholesterol": 0.0,
-              "mg_sodium": 530.0,
-              "g_carbs": 64.0,
-              "g_fiber": 0.0,
-              "g_sugar": 30.0,
-              "g_added_sugar": 26.0,
-              "g_protein": 18.0,
+              "mg_cholesterol": 18.0,
+              "mg_sodium": 640.0,
+              "g_carbs": 47.0,
+              "g_fiber": 5.0,
+              "g_sugar": 15.0,
+              "g_added_sugar": 12.0,
+              "g_protein": 17.0,
               "mcg_vitamin_d": 0.0,
-              "mg_calcium": 90.0,
+              "mg_calcium": 260.0,
               "mg_iron": 1.8,
-              "mg_potassium": 470.0,
+              "mg_potassium": 350.0,
               "mg_vitamin_c": 0.0,
-              "serving_size": "1 each"
+              "serving_size": "1 package"
             }
           },
           "express": {
@@ -5253,39 +5295,22 @@
             }
           },
           "milk": {
-            "Chocolate Skim Milk": {
-              "calories": 110.0,
-              "g_fat": 0.0,
-              "g_saturated_fat": 0.0,
+            "1% Chocolate Milk": {
+              "calories": 150.0,
+              "g_fat": 2.5,
+              "g_saturated_fat": 1.5,
               "g_trans_fat": 0.0,
-              "mg_cholesterol": 5.0,
-              "mg_sodium": 210.0,
-              "g_carbs": 19.0,
+              "mg_cholesterol": 10.0,
+              "mg_sodium": 220.0,
+              "g_carbs": 24.0,
               "g_fiber": 0.0,
-              "g_sugar": 18.0,
-              "g_added_sugar": 7.0,
+              "g_sugar": 22.0,
+              "g_added_sugar": 10.0,
               "g_protein": 8.0,
               "mcg_vitamin_d": 2.0,
               "mg_calcium": 330.0,
-              "mg_iron": 0.0,
+              "mg_iron": 0.4,
               "mg_potassium": 380.0,
-              "serving_size": "1 carton"
-            },
-            "Skim Milk": {
-              "calories": 90.0,
-              "g_fat": 0.0,
-              "g_saturated_fat": 0.0,
-              "mg_cholesterol": 5.0,
-              "mg_sodium": 105.0,
-              "g_carbs": 12.0,
-              "g_fiber": 0.0,
-              "g_sugar": 13.0,
-              "g_protein": 8.0,
-              "mcg_vitamin_d": 3.0,
-              "mg_calcium": 310.0,
-              "mg_iron": 0.1,
-              "mg_potassium": 390.0,
-              "mg_vitamin_c": 0.0,
               "serving_size": "1 carton"
             },
             "1% Milk": {
@@ -5303,6 +5328,24 @@
               "mg_iron": 0.1,
               "mg_potassium": 370.0,
               "mg_vitamin_c": 0.0,
+              "serving_size": "1 carton"
+            },
+            "Skim Chocolate Lactose Free Milk": {
+              "calories": 110.0,
+              "g_fat": 0.0,
+              "g_saturated_fat": 0.0,
+              "g_trans_fat": 0.0,
+              "mg_cholesterol": 5.0,
+              "mg_sodium": 210.0,
+              "g_carbs": 19.0,
+              "g_fiber": 0.0,
+              "g_sugar": 17.0,
+              "g_added_sugar": 6.0,
+              "g_protein": 8.0,
+              "mcg_vitamin_d": 2.0,
+              "mg_calcium": 330.0,
+              "mg_iron": 0.0,
+              "mg_potassium": 380.0,
               "serving_size": "1 carton"
             }
           }
@@ -5325,7 +5368,7 @@
         ],
         "condiments": [],
         "milk": [
-          "Chocolate Skim Milk",
+          "1% Chocolate Milk",
           "1% Milk",
           "Skim Chocolate Lactose Free Milk"
         ]
@@ -5336,7 +5379,7 @@
           "Pepperoni Pizza"
         ],
         "daily_serve": [
-          "Peanut Butter & Grape Jelly Uncrustable"
+          "PBJ Uncrustable Sandwich, Goldfish & Cheese Stick Pack"
         ],
         "express": [
           "All-American Cobb Salad",
@@ -5352,9 +5395,9 @@
         ],
         "condiments": [],
         "milk": [
-          "Chocolate Skim Milk",
-          "Skim Milk",
-          "1% Milk"
+          "1% Chocolate Milk",
+          "1% Milk",
+          "Skim Chocolate Lactose Free Milk"
         ]
       },
       "nutrition": {
@@ -5480,21 +5523,21 @@
             }
           },
           "milk": {
-            "Chocolate Skim Milk": {
-              "calories": 110.0,
-              "g_fat": 0.0,
-              "g_saturated_fat": 0.0,
+            "1% Chocolate Milk": {
+              "calories": 150.0,
+              "g_fat": 2.5,
+              "g_saturated_fat": 1.5,
               "g_trans_fat": 0.0,
-              "mg_cholesterol": 5.0,
-              "mg_sodium": 210.0,
-              "g_carbs": 19.0,
+              "mg_cholesterol": 10.0,
+              "mg_sodium": 220.0,
+              "g_carbs": 24.0,
               "g_fiber": 0.0,
-              "g_sugar": 18.0,
-              "g_added_sugar": 7.0,
+              "g_sugar": 22.0,
+              "g_added_sugar": 10.0,
               "g_protein": 8.0,
               "mcg_vitamin_d": 2.0,
               "mg_calcium": 330.0,
-              "mg_iron": 0.0,
+              "mg_iron": 0.4,
               "mg_potassium": 380.0,
               "serving_size": "1 carton"
             },
@@ -5576,24 +5619,24 @@
             }
           },
           "daily_serve": {
-            "Peanut Butter & Grape Jelly Uncrustable": {
-              "calories": 600.0,
-              "g_fat": 33.0,
+            "PBJ Uncrustable Sandwich, Goldfish & Cheese Stick Pack": {
+              "calories": 480.0,
+              "g_fat": 25.0,
               "g_saturated_fat": 7.0,
               "g_trans_fat": 0.0,
-              "mg_cholesterol": 0.0,
-              "mg_sodium": 530.0,
-              "g_carbs": 64.0,
-              "g_fiber": 0.0,
-              "g_sugar": 30.0,
-              "g_added_sugar": 26.0,
-              "g_protein": 18.0,
+              "mg_cholesterol": 18.0,
+              "mg_sodium": 640.0,
+              "g_carbs": 47.0,
+              "g_fiber": 5.0,
+              "g_sugar": 15.0,
+              "g_added_sugar": 12.0,
+              "g_protein": 17.0,
               "mcg_vitamin_d": 0.0,
-              "mg_calcium": 90.0,
+              "mg_calcium": 260.0,
               "mg_iron": 1.8,
-              "mg_potassium": 470.0,
+              "mg_potassium": 350.0,
               "mg_vitamin_c": 0.0,
-              "serving_size": "1 each"
+              "serving_size": "1 package"
             }
           },
           "express": {
@@ -5713,39 +5756,22 @@
             }
           },
           "milk": {
-            "Chocolate Skim Milk": {
-              "calories": 110.0,
-              "g_fat": 0.0,
-              "g_saturated_fat": 0.0,
+            "1% Chocolate Milk": {
+              "calories": 150.0,
+              "g_fat": 2.5,
+              "g_saturated_fat": 1.5,
               "g_trans_fat": 0.0,
-              "mg_cholesterol": 5.0,
-              "mg_sodium": 210.0,
-              "g_carbs": 19.0,
+              "mg_cholesterol": 10.0,
+              "mg_sodium": 220.0,
+              "g_carbs": 24.0,
               "g_fiber": 0.0,
-              "g_sugar": 18.0,
-              "g_added_sugar": 7.0,
+              "g_sugar": 22.0,
+              "g_added_sugar": 10.0,
               "g_protein": 8.0,
               "mcg_vitamin_d": 2.0,
               "mg_calcium": 330.0,
-              "mg_iron": 0.0,
+              "mg_iron": 0.4,
               "mg_potassium": 380.0,
-              "serving_size": "1 carton"
-            },
-            "Skim Milk": {
-              "calories": 90.0,
-              "g_fat": 0.0,
-              "g_saturated_fat": 0.0,
-              "mg_cholesterol": 5.0,
-              "mg_sodium": 105.0,
-              "g_carbs": 12.0,
-              "g_fiber": 0.0,
-              "g_sugar": 13.0,
-              "g_protein": 8.0,
-              "mcg_vitamin_d": 3.0,
-              "mg_calcium": 310.0,
-              "mg_iron": 0.1,
-              "mg_potassium": 390.0,
-              "mg_vitamin_c": 0.0,
               "serving_size": "1 carton"
             },
             "1% Milk": {
@@ -5763,6 +5789,24 @@
               "mg_iron": 0.1,
               "mg_potassium": 370.0,
               "mg_vitamin_c": 0.0,
+              "serving_size": "1 carton"
+            },
+            "Skim Chocolate Lactose Free Milk": {
+              "calories": 110.0,
+              "g_fat": 0.0,
+              "g_saturated_fat": 0.0,
+              "g_trans_fat": 0.0,
+              "mg_cholesterol": 5.0,
+              "mg_sodium": 210.0,
+              "g_carbs": 19.0,
+              "g_fiber": 0.0,
+              "g_sugar": 17.0,
+              "g_added_sugar": 6.0,
+              "g_protein": 8.0,
+              "mcg_vitamin_d": 2.0,
+              "mg_calcium": 330.0,
+              "mg_iron": 0.0,
+              "mg_potassium": 380.0,
               "serving_size": "1 carton"
             }
           }

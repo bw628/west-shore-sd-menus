@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T23:38:32.207184Z",
+  "generated_at": "2026-12-08T21:47:50.275722Z",
   "school": "Washington Heights Primary School",
   "slug": "washington-heights-elementary",
   "weeks": [
@@ -1729,7 +1729,6 @@
       "breakfast": {
         "entree": [
           "Blueberry Muffin Top",
-          "Giant Vanilla Goldfish Grahams",
           "Country Chicken & Cheese Biscuit"
         ],
         "daily_serve": [
@@ -1801,25 +1800,6 @@
               "mg_potassium": 60.0,
               "mg_vitamin_c": 0.0,
               "serving_size": "1 muffin"
-            },
-            "Giant Vanilla Goldfish Grahams": {
-              "calories": 120.0,
-              "g_fat": 4.0,
-              "g_saturated_fat": 1.0,
-              "g_trans_fat": 0.0,
-              "mg_cholesterol": 0.0,
-              "mg_sodium": 105.0,
-              "g_carbs": 19.0,
-              "g_fiber": 1.0,
-              "g_sugar": 7.0,
-              "g_added_sugar": 7.0,
-              "g_protein": 1.0,
-              "mcg_vitamin_d": 0.0,
-              "mg_calcium": 100.0,
-              "mg_iron": 2.1,
-              "mg_potassium": 40.0,
-              "mg_vitamin_c": 3.0,
-              "serving_size": "1 package"
             },
             "Country Chicken & Cheese Biscuit": {
               "calories": 340.0,
@@ -4746,7 +4726,8 @@
       "breakfast": {
         "entree": [
           "Turkey Pancake Wrap",
-          "Strawberry Nutri-Grain Bar"
+          "Strawberry Nutri-Grain Bar",
+          "Giant Vanilla Goldfish Grahams"
         ],
         "daily_serve": [
           "Honey Cheerios Cereal",
@@ -4834,6 +4815,25 @@
               "mg_iron": 2.0,
               "mg_potassium": 115.0,
               "serving_size": "1 each"
+            },
+            "Giant Vanilla Goldfish Grahams": {
+              "calories": 120.0,
+              "g_fat": 4.0,
+              "g_saturated_fat": 1.0,
+              "g_trans_fat": 0.0,
+              "mg_cholesterol": 0.0,
+              "mg_sodium": 105.0,
+              "g_carbs": 19.0,
+              "g_fiber": 1.0,
+              "g_sugar": 7.0,
+              "g_added_sugar": 7.0,
+              "g_protein": 1.0,
+              "mcg_vitamin_d": 0.0,
+              "mg_calcium": 100.0,
+              "mg_iron": 2.1,
+              "mg_potassium": 40.0,
+              "mg_vitamin_c": 3.0,
+              "serving_size": "1 package"
             }
           },
           "daily_serve": {
