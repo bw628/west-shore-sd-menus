@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T21:47:48.830618Z",
+  "generated_at": "2026-12-10T00:38:52.641730Z",
   "school": "Red Mill Primary School",
   "slug": "redmill-elementary",
   "weeks": [
@@ -8912,10 +8912,10 @@
         ],
         "milk": [
           "Chocolate Skim Milk",
-          "Skim Milk",
           "1% Chocolate Milk",
-          "1% Milk",
+          "Skim Milk",
           "1% Strawberry Milk",
+          "1% Milk",
           "1% Lactose Free Milk"
         ]
       },
@@ -9631,23 +9631,6 @@
               "mg_potassium": 380.0,
               "serving_size": "1 carton"
             },
-            "Skim Milk": {
-              "calories": 90.0,
-              "g_fat": 0.0,
-              "g_saturated_fat": 0.0,
-              "mg_cholesterol": 5.0,
-              "mg_sodium": 105.0,
-              "g_carbs": 12.0,
-              "g_fiber": 0.0,
-              "g_sugar": 13.0,
-              "g_protein": 8.0,
-              "mcg_vitamin_d": 3.0,
-              "mg_calcium": 310.0,
-              "mg_iron": 0.1,
-              "mg_potassium": 390.0,
-              "mg_vitamin_c": 0.0,
-              "serving_size": "1 carton"
-            },
             "1% Chocolate Milk": {
               "calories": 150.0,
               "g_fat": 2.5,
@@ -9666,20 +9649,20 @@
               "mg_potassium": 380.0,
               "serving_size": "1 carton"
             },
-            "1% Milk": {
-              "calories": 100.0,
-              "g_fat": 2.5,
-              "g_saturated_fat": 1.5,
-              "mg_cholesterol": 12.0,
+            "Skim Milk": {
+              "calories": 90.0,
+              "g_fat": 0.0,
+              "g_saturated_fat": 0.0,
+              "mg_cholesterol": 5.0,
               "mg_sodium": 105.0,
               "g_carbs": 12.0,
               "g_fiber": 0.0,
               "g_sugar": 13.0,
               "g_protein": 8.0,
-              "mcg_vitamin_d": 2.9,
+              "mcg_vitamin_d": 3.0,
               "mg_calcium": 310.0,
               "mg_iron": 0.1,
-              "mg_potassium": 370.0,
+              "mg_potassium": 390.0,
               "mg_vitamin_c": 0.0,
               "serving_size": "1 carton"
             },
@@ -9699,6 +9682,23 @@
               "mg_calcium": 290.0,
               "mg_iron": 0.0,
               "mg_potassium": 380.0,
+              "serving_size": "1 carton"
+            },
+            "1% Milk": {
+              "calories": 100.0,
+              "g_fat": 2.5,
+              "g_saturated_fat": 1.5,
+              "mg_cholesterol": 12.0,
+              "mg_sodium": 105.0,
+              "g_carbs": 12.0,
+              "g_fiber": 0.0,
+              "g_sugar": 13.0,
+              "g_protein": 8.0,
+              "mcg_vitamin_d": 2.9,
+              "mg_calcium": 310.0,
+              "mg_iron": 0.1,
+              "mg_potassium": 370.0,
+              "mg_vitamin_c": 0.0,
               "serving_size": "1 carton"
             },
             "1% Lactose Free Milk": {
