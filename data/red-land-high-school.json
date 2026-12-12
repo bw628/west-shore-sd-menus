@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T03:05:32.721328Z",
+  "generated_at": "2026-12-12T03:04:11.725793Z",
   "school": "Red Land High School",
   "slug": "red-land-high-school",
   "weeks": [
@@ -3754,8 +3754,8 @@
           "Egg Chef Salad",
           "Dinner Roll",
           "Strawberry & Yogurt Parfait",
-          "Spinach & Romaine Chicken & Cheese Salad",
           "Garden Salad w/ Cheese",
+          "Spinach & Romaine Chicken & Cheese Salad",
           "Turkey & Cheese BaBoom Sub"
         ],
         "vegetable": [
@@ -4392,25 +4392,6 @@
               "mg_vitamin_c": 32.0,
               "serving_size": "1 serving"
             },
-            "Spinach & Romaine Chicken & Cheese Salad": {
-              "calories": 140.0,
-              "g_fat": 7.0,
-              "g_saturated_fat": 3.5,
-              "g_trans_fat": 0.0,
-              "mg_cholesterol": 46.0,
-              "mg_sodium": 190.0,
-              "g_carbs": 3.0,
-              "g_fiber": 1.0,
-              "g_sugar": 0.0,
-              "g_added_sugar": 0.0,
-              "g_protein": 16.0,
-              "mcg_vitamin_d": 0.0,
-              "mg_calcium": 130.0,
-              "mg_iron": 1.1,
-              "mg_potassium": 400.0,
-              "mg_vitamin_c": 6.0,
-              "serving_size": "1 each"
-            },
             "Garden Salad w/ Cheese": {
               "calories": 230.0,
               "g_fat": 16.0,
@@ -4428,6 +4409,25 @@
               "mg_iron": 0.7,
               "mg_potassium": 370.0,
               "mg_vitamin_c": 8.0,
+              "serving_size": "1 each"
+            },
+            "Spinach & Romaine Chicken & Cheese Salad": {
+              "calories": 140.0,
+              "g_fat": 7.0,
+              "g_saturated_fat": 3.5,
+              "g_trans_fat": 0.0,
+              "mg_cholesterol": 46.0,
+              "mg_sodium": 190.0,
+              "g_carbs": 3.0,
+              "g_fiber": 1.0,
+              "g_sugar": 0.0,
+              "g_added_sugar": 0.0,
+              "g_protein": 16.0,
+              "mcg_vitamin_d": 0.0,
+              "mg_calcium": 130.0,
+              "mg_iron": 1.1,
+              "mg_potassium": 400.0,
+              "mg_vitamin_c": 6.0,
               "serving_size": "1 each"
             },
             "Turkey & Cheese BaBoom Sub": {
