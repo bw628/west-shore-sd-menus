@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:40:05.043953Z",
+  "generated_at": "2026-12-16T19:48:27.223771Z",
   "school": "Washington Heights Primary School",
   "slug": "washington-heights-elementary",
   "weeks": [
@@ -1145,7 +1145,9 @@
         ],
         "fruit": [
           "Applesauce",
-          "Fresh Pear Half"
+          "Fresh Pear Half",
+          "Fresh Apple Slices",
+          "Fresh Orange"
         ],
         "condiments": [],
         "milk": [
@@ -1173,7 +1175,11 @@
           "Baby Carrots"
         ],
         "fruit": [
-          "Fresh Apple Wedges"
+          "Fresh Apple Wedges",
+          "Fresh Orange",
+          "Mandarin Oranges",
+          "Diced Peaches",
+          "Mixed Fruit"
         ],
         "condiments": [],
         "milk": [
@@ -1433,6 +1439,42 @@
               "mg_potassium": 110.0,
               "mg_vitamin_c": 4.0,
               "serving_size": "0.5 each"
+            },
+            "Fresh Apple Slices": {
+              "calories": 45.0,
+              "g_fat": 0.0,
+              "g_saturated_fat": 0.0,
+              "g_trans_fat": 0.0,
+              "mg_cholesterol": 0.0,
+              "mg_sodium": 0.0,
+              "g_carbs": 11.0,
+              "g_fiber": 2.0,
+              "g_sugar": 9.0,
+              "g_added_sugar": 0.0,
+              "g_protein": 0.0,
+              "mg_calcium": 20.0,
+              "mg_iron": 0.2,
+              "mg_potassium": 90.0,
+              "mg_vitamin_c": 58.0,
+              "serving_size": "1 each"
+            },
+            "Fresh Orange": {
+              "calories": 45.0,
+              "g_fat": 0.0,
+              "g_saturated_fat": 0.0,
+              "g_trans_fat": 0.0,
+              "mg_cholesterol": 0.0,
+              "mg_sodium": 0.0,
+              "g_carbs": 12.0,
+              "g_fiber": 2.0,
+              "g_sugar": 9.0,
+              "g_protein": 1.0,
+              "mcg_vitamin_d": 0.0,
+              "mg_calcium": 40.0,
+              "mg_iron": 0.1,
+              "mg_potassium": 180.0,
+              "mg_vitamin_c": 53.0,
+              "serving_size": "1 each"
             }
           },
           "milk": {
@@ -1685,6 +1727,80 @@
               "mg_potassium": 65.0,
               "mg_vitamin_c": 3.0,
               "serving_size": "4 wedge"
+            },
+            "Fresh Orange": {
+              "calories": 45.0,
+              "g_fat": 0.0,
+              "g_saturated_fat": 0.0,
+              "g_trans_fat": 0.0,
+              "mg_cholesterol": 0.0,
+              "mg_sodium": 0.0,
+              "g_carbs": 12.0,
+              "g_fiber": 2.0,
+              "g_sugar": 9.0,
+              "g_protein": 1.0,
+              "mcg_vitamin_d": 0.0,
+              "mg_calcium": 40.0,
+              "mg_iron": 0.1,
+              "mg_potassium": 180.0,
+              "mg_vitamin_c": 53.0,
+              "serving_size": "1 each"
+            },
+            "Mandarin Oranges": {
+              "calories": 80.0,
+              "g_fat": 0.0,
+              "g_saturated_fat": 0.0,
+              "g_trans_fat": 0.0,
+              "mg_cholesterol": 0.0,
+              "mg_sodium": 10.0,
+              "g_carbs": 20.0,
+              "g_fiber": 1.0,
+              "g_sugar": 19.0,
+              "g_added_sugar": 12.0,
+              "g_protein": 1.0,
+              "mcg_vitamin_d": 0.0,
+              "mg_calcium": 10.0,
+              "mg_iron": 0.5,
+              "mg_potassium": 100.0,
+              "mg_vitamin_c": 25.0,
+              "serving_size": "0.5 cups"
+            },
+            "Diced Peaches": {
+              "calories": 50.0,
+              "g_fat": 0.0,
+              "g_saturated_fat": 0.0,
+              "g_trans_fat": 0.0,
+              "mg_cholesterol": 0.0,
+              "mg_sodium": 0.0,
+              "g_carbs": 12.0,
+              "g_fiber": 1.0,
+              "g_sugar": 10.0,
+              "g_added_sugar": 0.0,
+              "g_protein": 1.0,
+              "mcg_vitamin_d": 0.0,
+              "mg_calcium": 10.0,
+              "mg_iron": 0.2,
+              "mg_potassium": 210.0,
+              "serving_size": "0.5 cups"
+            },
+            "Mixed Fruit": {
+              "calories": 70.0,
+              "g_fat": 0.0,
+              "g_saturated_fat": 0.0,
+              "g_trans_fat": 0.0,
+              "mg_cholesterol": 0.0,
+              "mg_sodium": 0.0,
+              "g_carbs": 16.0,
+              "g_fiber": 2.0,
+              "g_sugar": 14.0,
+              "g_added_sugar": 5.0,
+              "g_protein": 1.0,
+              "mcg_vitamin_d": 0.0,
+              "mg_calcium": 10.0,
+              "mg_iron": 0.2,
+              "mg_potassium": 125.0,
+              "mg_vitamin_c": 5.0,
+              "serving_size": "0.5 cups"
             }
           },
           "milk": {
