@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T19:48:25.801995Z",
+  "generated_at": "2026-12-17T16:19:06.382853Z",
   "school": "Red Mill Primary School",
   "slug": "redmill-elementary",
   "weeks": [
@@ -5107,23 +5107,23 @@
         "breakfast": {
           "entree": {
             "Blueberry Muffin Square": {
-              "calories": 9960.0,
-              "g_fat": 259.0,
-              "g_saturated_fat": 125.0,
+              "calories": 160.0,
+              "g_fat": 4.0,
+              "g_saturated_fat": 2.0,
               "g_trans_fat": 0.0,
-              "mg_cholesterol": 175.0,
-              "mg_sodium": 13310.0,
-              "g_carbs": 1828.0,
-              "g_fiber": 115.0,
-              "g_sugar": 738.0,
-              "g_added_sugar": 492.0,
-              "g_protein": 117.0,
+              "mg_cholesterol": 3.0,
+              "mg_sodium": 210.0,
+              "g_carbs": 29.0,
+              "g_fiber": 2.0,
+              "g_sugar": 12.0,
+              "g_added_sugar": 8.0,
+              "g_protein": 2.0,
               "mcg_vitamin_d": 0.0,
-              "mg_calcium": 730.0,
-              "mg_iron": 49.0,
-              "mg_potassium": 5570.0,
-              "mg_vitamin_c": 52.0,
-              "serving_size": "1 each"
+              "mg_calcium": 10.0,
+              "mg_iron": 0.8,
+              "mg_potassium": 85.0,
+              "mg_vitamin_c": 1.0,
+              "serving_size": "0.0156 each"
             },
             "Pretzel Goldfish Crackers": {
               "calories": 90.0,
@@ -5798,8 +5798,8 @@
         ],
         "milk": [
           "Chocolate Skim Milk",
-          "1% Chocolate Milk",
           "1% Milk",
+          "1% Chocolate Milk",
           "1% Strawberry Milk",
           "1% Lactose Free Milk"
         ]
@@ -6325,6 +6325,23 @@
               "mg_potassium": 380.0,
               "serving_size": "1 carton"
             },
+            "1% Milk": {
+              "calories": 100.0,
+              "g_fat": 2.5,
+              "g_saturated_fat": 1.5,
+              "mg_cholesterol": 12.0,
+              "mg_sodium": 105.0,
+              "g_carbs": 12.0,
+              "g_fiber": 0.0,
+              "g_sugar": 13.0,
+              "g_protein": 8.0,
+              "mcg_vitamin_d": 2.9,
+              "mg_calcium": 310.0,
+              "mg_iron": 0.1,
+              "mg_potassium": 370.0,
+              "mg_vitamin_c": 0.0,
+              "serving_size": "1 carton"
+            },
             "1% Chocolate Milk": {
               "calories": 150.0,
               "g_fat": 2.5,
@@ -6341,23 +6358,6 @@
               "mg_calcium": 330.0,
               "mg_iron": 0.4,
               "mg_potassium": 380.0,
-              "serving_size": "1 carton"
-            },
-            "1% Milk": {
-              "calories": 100.0,
-              "g_fat": 2.5,
-              "g_saturated_fat": 1.5,
-              "mg_cholesterol": 12.0,
-              "mg_sodium": 105.0,
-              "g_carbs": 12.0,
-              "g_fiber": 0.0,
-              "g_sugar": 13.0,
-              "g_protein": 8.0,
-              "mcg_vitamin_d": 2.9,
-              "mg_calcium": 310.0,
-              "mg_iron": 0.1,
-              "mg_potassium": 370.0,
-              "mg_vitamin_c": 0.0,
               "serving_size": "1 carton"
             },
             "1% Strawberry Milk": {
