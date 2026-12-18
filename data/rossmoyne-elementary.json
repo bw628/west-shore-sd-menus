@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T16:19:07.212234Z",
+  "generated_at": "2026-12-18T16:05:06.602807Z",
   "school": "Rossmoyne Primary School",
   "slug": "rossmoyne-elementary",
   "weeks": [
@@ -2520,7 +2520,9 @@
       "breakfast": {
         "entree": [
           "Chicken Ham & Cheese Bagel",
-          "Pancake Bites"
+          "Pancake Bites",
+          "Strawberry Nutri-Grain Bar",
+          "Cheddar Cheese Cubes"
         ],
         "daily_serve": [
           "Cocoa Puffs Cereal",
@@ -2606,6 +2608,42 @@
               "mg_potassium": 125.0,
               "mg_vitamin_c": 0.0,
               "serving_size": "6 each"
+            },
+            "Strawberry Nutri-Grain Bar": {
+              "calories": 150.0,
+              "g_fat": 3.5,
+              "g_saturated_fat": 0.5,
+              "g_trans_fat": 0.0,
+              "mg_cholesterol": 0.0,
+              "mg_sodium": 140.0,
+              "g_carbs": 30.0,
+              "g_fiber": 3.0,
+              "g_sugar": 12.0,
+              "g_added_sugar": 12.0,
+              "g_protein": 2.0,
+              "mcg_vitamin_d": 2.2,
+              "mg_calcium": 140.0,
+              "mg_iron": 2.0,
+              "mg_potassium": 115.0,
+              "serving_size": "1 each"
+            },
+            "Cheddar Cheese Cubes": {
+              "calories": 90.0,
+              "g_fat": 7.0,
+              "g_saturated_fat": 4.5,
+              "g_trans_fat": 0.0,
+              "mg_cholesterol": 22.0,
+              "mg_sodium": 190.0,
+              "g_carbs": 0.0,
+              "g_fiber": 0.0,
+              "g_sugar": 0.0,
+              "g_added_sugar": 0.0,
+              "g_protein": 7.0,
+              "mcg_vitamin_d": 0.0,
+              "mg_calcium": 200.0,
+              "mg_iron": 0.2,
+              "mg_potassium": 30.0,
+              "serving_size": "1 each"
             }
           },
           "daily_serve": {

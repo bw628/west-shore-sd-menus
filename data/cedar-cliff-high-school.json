@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T16:18:57.483221Z",
+  "generated_at": "2026-12-18T16:04:57.707401Z",
   "school": "Cedar Cliff High School",
   "slug": "cedar-cliff-high-school",
   "weeks": [
@@ -6385,8 +6385,8 @@
         "entree": [
           "Penne Alfredo w/ Chicken & Roasted Broccoli",
           "Sliced Roast Turkey",
-          "Garlic  Texas Toast",
           "Poultry Gravy",
+          "Garlic  Texas Toast",
           "Corn w/ Margarine",
           "Mashed Potatoes",
           "Cornbread Stuffing"
@@ -6886,24 +6886,6 @@
               "mg_potassium": 490.0,
               "serving_size": "3 ozw"
             },
-            "Garlic  Texas Toast": {
-              "calories": 120.0,
-              "g_fat": 4.5,
-              "g_saturated_fat": 1.0,
-              "g_trans_fat": 0.0,
-              "mg_cholesterol": 0.0,
-              "mg_sodium": 115.0,
-              "g_carbs": 16.0,
-              "g_fiber": 2.0,
-              "g_sugar": 1.0,
-              "g_added_sugar": 0.0,
-              "g_protein": 3.0,
-              "mcg_vitamin_d": 0.0,
-              "mg_calcium": 10.0,
-              "mg_iron": 1.0,
-              "mg_potassium": 130.0,
-              "serving_size": "1 slice"
-            },
             "Poultry Gravy": {
               "calories": 2240.0,
               "g_fat": 37.0,
@@ -6922,6 +6904,24 @@
               "mg_potassium": 2030.0,
               "mg_vitamin_c": 0.0,
               "serving_size": "1 gallons"
+            },
+            "Garlic  Texas Toast": {
+              "calories": 120.0,
+              "g_fat": 4.5,
+              "g_saturated_fat": 1.0,
+              "g_trans_fat": 0.0,
+              "mg_cholesterol": 0.0,
+              "mg_sodium": 115.0,
+              "g_carbs": 16.0,
+              "g_fiber": 2.0,
+              "g_sugar": 1.0,
+              "g_added_sugar": 0.0,
+              "g_protein": 3.0,
+              "mcg_vitamin_d": 0.0,
+              "mg_calcium": 10.0,
+              "mg_iron": 1.0,
+              "mg_potassium": 130.0,
+              "serving_size": "1 slice"
             },
             "Corn w/ Margarine": {
               "calories": 100.0,

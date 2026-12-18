@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T16:18:59.071047Z",
+  "generated_at": "2026-12-18T16:04:59.274955Z",
   "school": "Fairview Intermediate School",
   "slug": "fairview-intermediate",
   "weeks": [
@@ -2841,7 +2841,9 @@
           "Giant Vanilla Goldfish Grahams"
         ],
         "fruit": [
-          "Apple Juice"
+          "Apple Juice",
+          "Fresh Grapes",
+          "Fresh Apple Slices"
         ],
         "condiments": [],
         "milk": [
@@ -3096,6 +3098,42 @@
               "mg_iron": 0.2,
               "mg_potassium": 160.0,
               "mg_vitamin_c": 36.0,
+              "serving_size": "1 each"
+            },
+            "Fresh Grapes": {
+              "calories": 60.0,
+              "g_fat": 0.0,
+              "g_saturated_fat": 0.0,
+              "g_trans_fat": 0.0,
+              "mg_cholesterol": 0.0,
+              "mg_sodium": 0.0,
+              "g_carbs": 15.0,
+              "g_fiber": 1.0,
+              "g_sugar": 14.0,
+              "g_protein": 1.0,
+              "mcg_vitamin_d": 0.0,
+              "mg_calcium": 10.0,
+              "mg_iron": 0.2,
+              "mg_potassium": 160.0,
+              "mg_vitamin_c": 3.0,
+              "serving_size": "0.5 cups"
+            },
+            "Fresh Apple Slices": {
+              "calories": 45.0,
+              "g_fat": 0.0,
+              "g_saturated_fat": 0.0,
+              "g_trans_fat": 0.0,
+              "mg_cholesterol": 0.0,
+              "mg_sodium": 0.0,
+              "g_carbs": 11.0,
+              "g_fiber": 2.0,
+              "g_sugar": 9.0,
+              "g_added_sugar": 0.0,
+              "g_protein": 0.0,
+              "mg_calcium": 20.0,
+              "mg_iron": 0.2,
+              "mg_potassium": 90.0,
+              "mg_vitamin_c": 58.0,
               "serving_size": "1 each"
             }
           },
