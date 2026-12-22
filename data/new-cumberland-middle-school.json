@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T19:41:48.104757Z",
+  "generated_at": "2026-12-22T17:25:25.262139Z",
   "school": "New Cumberland Middle School",
   "slug": "new-cumberland-middle-school",
   "weeks": [
@@ -1604,8 +1604,8 @@
         "entree": [
           "Mini Maple Pancakes",
           "Sliced Roast Turkey",
-          "Poultry Gravy",
           "Colby Cheese Omelet",
+          "Poultry Gravy",
           "Syrup",
           "Corn w/ Margarine",
           "Mashed Potatoes",
@@ -2080,25 +2080,6 @@
               "mg_potassium": 490.0,
               "serving_size": "3 ozw"
             },
-            "Poultry Gravy": {
-              "calories": 2240.0,
-              "g_fat": 37.0,
-              "g_saturated_fat": 11.0,
-              "g_trans_fat": 0.0,
-              "mg_cholesterol": 227.0,
-              "mg_sodium": 7880.0,
-              "g_carbs": 430.0,
-              "g_fiber": 1.0,
-              "g_sugar": 64.0,
-              "g_added_sugar": 18.0,
-              "g_protein": 47.0,
-              "mcg_vitamin_d": 0.0,
-              "mg_calcium": 790.0,
-              "mg_iron": 5.3,
-              "mg_potassium": 2030.0,
-              "mg_vitamin_c": 0.0,
-              "serving_size": "1 gallons"
-            },
             "Colby Cheese Omelet": {
               "calories": 120.0,
               "g_fat": 10.0,
@@ -2117,6 +2098,25 @@
               "mg_potassium": 75.0,
               "mg_vitamin_c": 0.0,
               "serving_size": "1 each"
+            },
+            "Poultry Gravy": {
+              "calories": 2240.0,
+              "g_fat": 37.0,
+              "g_saturated_fat": 11.0,
+              "g_trans_fat": 0.0,
+              "mg_cholesterol": 227.0,
+              "mg_sodium": 7880.0,
+              "g_carbs": 430.0,
+              "g_fiber": 1.0,
+              "g_sugar": 64.0,
+              "g_added_sugar": 18.0,
+              "g_protein": 47.0,
+              "mcg_vitamin_d": 0.0,
+              "mg_calcium": 790.0,
+              "mg_iron": 5.3,
+              "mg_potassium": 2030.0,
+              "mg_vitamin_c": 0.0,
+              "serving_size": "1 gallons"
             },
             "Syrup": {
               "calories": 110.0,

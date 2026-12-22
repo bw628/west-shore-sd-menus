@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T19:41:51.470861Z",
+  "generated_at": "2026-12-22T17:25:27.518932Z",
   "school": "Rossmoyne Primary School",
   "slug": "rossmoyne-elementary",
   "weeks": [
@@ -101,23 +101,23 @@
         "breakfast": {
           "entree": {
             "Blueberry Muffin Square": {
-              "calories": 9960.0,
-              "g_fat": 259.0,
-              "g_saturated_fat": 125.0,
+              "calories": 160.0,
+              "g_fat": 4.0,
+              "g_saturated_fat": 2.0,
               "g_trans_fat": 0.0,
-              "mg_cholesterol": 175.0,
-              "mg_sodium": 13310.0,
-              "g_carbs": 1828.0,
-              "g_fiber": 115.0,
-              "g_sugar": 738.0,
-              "g_added_sugar": 492.0,
-              "g_protein": 117.0,
+              "mg_cholesterol": 3.0,
+              "mg_sodium": 210.0,
+              "g_carbs": 29.0,
+              "g_fiber": 2.0,
+              "g_sugar": 12.0,
+              "g_added_sugar": 8.0,
+              "g_protein": 2.0,
               "mcg_vitamin_d": 0.0,
-              "mg_calcium": 730.0,
-              "mg_iron": 49.0,
-              "mg_potassium": 5570.0,
-              "mg_vitamin_c": 52.0,
-              "serving_size": "1 each"
+              "mg_calcium": 10.0,
+              "mg_iron": 0.8,
+              "mg_potassium": 85.0,
+              "mg_vitamin_c": 1.0,
+              "serving_size": "0.0156 each"
             },
             "Pretzel Goldfish Crackers": {
               "calories": 90.0,
@@ -6200,8 +6200,8 @@
         ],
         "fruit": [
           "Applesauce",
-          "Fresh Pear Half",
           "Diced Peaches",
+          "Fresh Pear Half",
           "Fruit Juice",
           "Grape Juice"
         ],
@@ -6435,24 +6435,6 @@
               "mg_vitamin_c": 10.0,
               "serving_size": "0.5 cups"
             },
-            "Fresh Pear Half": {
-              "calories": 50.0,
-              "g_fat": 0.0,
-              "g_saturated_fat": 0.0,
-              "g_trans_fat": 0.0,
-              "mg_cholesterol": 0.0,
-              "mg_sodium": 0.0,
-              "g_carbs": 14.0,
-              "g_fiber": 3.0,
-              "g_sugar": 9.0,
-              "g_protein": 0.0,
-              "mcg_vitamin_d": 0.0,
-              "mg_calcium": 10.0,
-              "mg_iron": 0.2,
-              "mg_potassium": 110.0,
-              "mg_vitamin_c": 4.0,
-              "serving_size": "0.5 each"
-            },
             "Diced Peaches": {
               "calories": 50.0,
               "g_fat": 0.0,
@@ -6470,6 +6452,24 @@
               "mg_iron": 0.2,
               "mg_potassium": 210.0,
               "serving_size": "0.5 cups"
+            },
+            "Fresh Pear Half": {
+              "calories": 50.0,
+              "g_fat": 0.0,
+              "g_saturated_fat": 0.0,
+              "g_trans_fat": 0.0,
+              "mg_cholesterol": 0.0,
+              "mg_sodium": 0.0,
+              "g_carbs": 14.0,
+              "g_fiber": 3.0,
+              "g_sugar": 9.0,
+              "g_protein": 0.0,
+              "mcg_vitamin_d": 0.0,
+              "mg_calcium": 10.0,
+              "mg_iron": 0.2,
+              "mg_potassium": 110.0,
+              "mg_vitamin_c": 4.0,
+              "serving_size": "0.5 each"
             },
             "Fruit Juice": {
               "calories": 70.0,
