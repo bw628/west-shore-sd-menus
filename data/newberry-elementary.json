@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T17:03:25.869282Z",
+  "generated_at": "2026-12-24T17:03:45.912840Z",
   "school": "Newberry Primary School",
   "slug": "newberry-elementary",
   "weeks": [
@@ -104,23 +104,23 @@
         "breakfast": {
           "entree": {
             "Blueberry Muffin Square": {
-              "calories": 160.0,
-              "g_fat": 4.0,
-              "g_saturated_fat": 2.0,
+              "calories": 9960.0,
+              "g_fat": 259.0,
+              "g_saturated_fat": 125.0,
               "g_trans_fat": 0.0,
-              "mg_cholesterol": 3.0,
-              "mg_sodium": 210.0,
-              "g_carbs": 29.0,
-              "g_fiber": 2.0,
-              "g_sugar": 12.0,
-              "g_added_sugar": 8.0,
-              "g_protein": 2.0,
+              "mg_cholesterol": 175.0,
+              "mg_sodium": 13310.0,
+              "g_carbs": 1828.0,
+              "g_fiber": 115.0,
+              "g_sugar": 738.0,
+              "g_added_sugar": 492.0,
+              "g_protein": 117.0,
               "mcg_vitamin_d": 0.0,
-              "mg_calcium": 10.0,
-              "mg_iron": 0.8,
-              "mg_potassium": 85.0,
-              "mg_vitamin_c": 1.0,
-              "serving_size": "0.0156 each"
+              "mg_calcium": 730.0,
+              "mg_iron": 49.0,
+              "mg_potassium": 5570.0,
+              "mg_vitamin_c": 52.0,
+              "serving_size": "1 each"
             },
             "Pretzel Goldfish Crackers": {
               "calories": 90.0,
