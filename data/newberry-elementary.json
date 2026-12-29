@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T20:38:43.291456Z",
+  "generated_at": "2026-12-29T17:44:55.048459Z",
   "school": "Newberry Primary School",
   "slug": "newberry-elementary",
   "weeks": [
@@ -5080,23 +5080,23 @@
         "breakfast": {
           "entree": {
             "Banana Chocolate Chip Muffin Square": {
-              "calories": 11560.0,
-              "g_fat": 349.0,
-              "g_saturated_fat": 182.0,
+              "calories": 180.0,
+              "g_fat": 5.0,
+              "g_saturated_fat": 3.0,
               "g_trans_fat": 0.0,
-              "mg_cholesterol": 192.0,
-              "mg_sodium": 13330.0,
-              "g_carbs": 2058.0,
-              "g_fiber": 130.0,
-              "g_sugar": 903.0,
-              "g_added_sugar": 687.0,
-              "g_protein": 135.0,
+              "mg_cholesterol": 3.0,
+              "mg_sodium": 210.0,
+              "g_carbs": 32.0,
+              "g_fiber": 2.0,
+              "g_sugar": 14.0,
+              "g_added_sugar": 11.0,
+              "g_protein": 2.0,
               "mcg_vitamin_d": 0.0,
-              "mg_calcium": 850.0,
-              "mg_iron": 76.1,
-              "mg_potassium": 8060.0,
-              "mg_vitamin_c": 55.0,
-              "serving_size": "1 each"
+              "mg_calcium": 10.0,
+              "mg_iron": 1.2,
+              "mg_potassium": 125.0,
+              "mg_vitamin_c": 1.0,
+              "serving_size": "0.0156 each"
             },
             "Animal Crackers": {
               "calories": 120.0,
